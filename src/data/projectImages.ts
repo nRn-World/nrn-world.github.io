@@ -186,4 +186,9 @@ export const PROJECT_IMAGES = {
     '/images/projects/ribegatan/home.webp',
     '/images/projects/ribegatan/mobile.webp',
   ],
+  liveRecension: [
+    '/images/projects/liveRecension/cover.png',
+    '/images/projects/liveRecension/review.png',
+    '/images/projects/liveRecension/mobile.png',
+  ],
 } as const;

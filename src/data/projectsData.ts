@@ -1515,6 +1515,52 @@ Play instantly in the browser, or install it to your home screen and keep growin
       storage: 'Runs in the browser, or about 40 MB installed',
     }
   },
+
+  // 27. LiveRecension (Direct Web App)
+  {
+    id: 'live-recension',
+    name: 'LiveRecension',
+    tagline: 'Live restaurant review display with instant QR code feedback from guests directly on screen.',
+    description: 'A real-time review showcase for restaurants and hospitality venues. Displays curated reviews on a tablet or TV screen while guests scan a dynamic QR code to rate, write a review, and upload a photo that appears live.',
+    detailedAbout: 'LiveRecension turns guest feedback into an engaging, live in-venue display.\n\nHighlights:\n• Dynamic QR Flow: Guests scan the on-screen QR code to open a mobile-first rating form and publish reviews in seconds.\n• Real-Time Screen Updates: New reviews trigger a celebration takeover animation and join the rotating showcase.\n• Optional Photo & Privacy Controls: Guests can attach a photo or choose to keep feedback private for the venue.\n• Google Places Ready: Supports live Google Maps reviews and venue photos when configured.',
+    version: 'v1.0.0',
+    releaseDate: '2026-12-01',
+    category: 'Websites',
+    tags: ['Webb', 'QR', 'Recensioner', 'Restaurang'],
+    platformBadge: 'WEB',
+    projectType: 'web_app',
+    liveDemoUrl: 'https://live-recension.vercel.app/',
+    featured: true,
+    downloadsCount: 0,
+    images: [...PROJECT_IMAGES.liveRecension],
+    downloadOptions: [],
+    specs: [
+      { label: 'Platform', value: 'Any modern browser (Tablet, TV & Mobile)', icon: 'globe' },
+      { label: 'Stack', value: 'Node.js, Vanilla JS, Vercel Serverless', icon: 'terminal' },
+      { label: 'QR Flow', value: 'Dynamic PNG QR generation & mobile rating form', icon: 'layers' },
+    ],
+    changelog: [
+      {
+        version: 'v1.0.0',
+        date: '2026.12.01',
+        isCurrent: true,
+        items: [
+          'Live tablet display with rotating review showcase and celebration takeover',
+          'Mobile-friendly QR rating form with optional photo upload and privacy toggle',
+          'Deployed on Vercel for instant testing outside local Wi-Fi',
+        ]
+      }
+    ],
+    githubUrl: 'https://github.com/nRn-World/LiveRecension',
+    license: 'MIT License',
+    maintainer: 'nRnWorld',
+    lastUpdated: 'Live Online',
+    systemRequirements: {
+      os: 'Any modern web browser',
+      ram: '1 GB RAM',
+      storage: 'Runs in browser',
+    }
+  },
 ];
 
 export const ALL_PROJECTS: Project[] = INITIAL_PROJECTS;
