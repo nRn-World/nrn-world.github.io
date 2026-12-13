@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy – Flash Video Downloader</title>
+    <meta
+      name="description"
+      content="Privacy Policy for the Flash Video Downloader browser extension by nRn World: local data handling, permissions explained, third-party services, and how to delete local data."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0b1120" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="canonical" href="https://nrnworld.one/p/flashvideodownloader/privacy.html" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png" />
+    <style>
+      :root { color-scheme: dark; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: #070d19;
+        color: #e2e8f0;
+        font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+      }
+      main {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 44px 20px 72px;
+      }
+      header {
+        border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+        padding-bottom: 20px;
+        margin-bottom: 28px;
+      }
+      h1 { margin: 0 0 8px; font-size: 2rem; color: #f8fafc; letter-spacing: -0.02em; }
+      .meta { margin: 0; font-size: 0.92rem; color: #94a3b8; }
+      h2 { margin: 2rem 0 0.6rem; font-size: 1.25rem; color: #f1f5f9; }
+      p, li { color: #cbd5e1; }
+      ul { padding-left: 1.25rem; }
+      li { margin-bottom: 0.45rem; }
+      strong { color: #f8fafc; }
+      code {
+        background: rgba(148, 163, 184, 0.14);
+        padding: 1px 6px;
+        border-radius: 5px;
+        font-size: 0.88em;
+        color: #7dd3fc;
+      }
+      a { color: #38bdf8; text-decoration: underline; text-underline-offset: 2px; }
+      a:hover { color: #7dd3fc; }
+      .summary {
+        background: rgba(15, 23, 42, 0.85);
+        border: 1px solid rgba(56, 189, 248, 0.3);
+        border-radius: 12px;
+        padding: 16px 18px;
+        margin-bottom: 24px;
+      }
+      footer {
+        margin-top: 44px;
+        padding-top: 18px;
+        border-top: 1px solid rgba(148, 163, 184, 0.18);
+        font-size: 0.88rem;
+        color: #94a3b8;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Privacy Policy</h1>
+        <p class="meta">
+          <strong>Extension:</strong> Flash Video Downloader (Chrome &amp; Firefox) &middot;
+          <strong>Developer:</strong> nRn World &middot;
+          <strong>Last updated:</strong> December 13, 2026
+        </p>
+      </header>
+
+      <div class="summary">
+        <strong>Summary:</strong> Flash Video Downloader is built to keep your activity on your own device.
+        Your downloaded videos, download history, and settings stay <strong>locally on your device</strong>.
+        We do not run analytics, we do not track your browsing, and <strong>no personal data is ever sold or shared</strong> with third parties.
+      </div>
+
+      <h2>1. Data the Extension Handles</h2>
+      <p>To detect and download videos you request, Flash Video Downloader handles the following data strictly on your device:</p>
+      <ul>
+        <li><strong>Detected media URLs (temporary, in memory):</strong> Media URLs and response headers (such as <code>Content-Type</code> and file size) from tabs you browse so downloadable video streams (MP4, WebM, HLS/M3U8, etc.) can be listed for you.</li>
+        <li><strong>Downloaded files (local):</strong> Videos you choose to download are saved directly to your computer using your browser's download manager or the folder/file you select. Files are never uploaded to our servers.</li>
+        <li><strong>Download history (local):</strong> Filename, sanitized URL (with query tokens stripped), file size, and timestamp stored locally in browser storage. Auto-deletion after 24 hours is enabled by default.</li>
+        <li><strong>Preferences &amp; queue state (local):</strong> Language choice, auto-delete setting, optional chosen save folder reference (IndexedDB), active download progress (session storage), and the local Free-tier daily download counter.</li>
+        <li><strong>Optional Pro license state (local):</strong> If you activate a Pro license key, a one-way SHA-256 hash of the key and its verification status are stored locally in browser storage.</li>
+      </ul>
+
+      <h2>2. What We Do Not Do</h2>
+      <ul>
+        <li><strong>No sale of personal data:</strong> We never sell, rent, trade, or share personal data with third parties.</li>
+        <li><strong>No user accounts or analytics:</strong> No sign-up is required, and no analytics, telemetry, or tracking scripts are included.</li>
+        <li><strong>No cloud storage of downloads or history:</strong> Your downloads, browsing history, and detected media URLs stay local on your device.</li>
+        <li><strong>No payment card collection:</strong> The extension never collects or processes payment information.</li>
+      </ul>
+
+      <h2>3. Browser Permissions and Why They Are Used</h2>
+      <ul>
+        <li><code>webRequest</code> &amp; host permissions (<code>&lt;all_urls&gt;</code>): Inspect media response headers to detect downloadable videos on pages you visit and supply required <code>Referer</code> headers when fetching streams you choose to download.</li>
+        <li><code>declarativeNetRequest</code>: Apply temporary request/response headers (such as <code>Referer</code> or <code>Content-Disposition</code>) so browser-managed downloads succeed on hosts that require them.</li>
+        <li><code>activeTab</code> &amp; <code>scripting</code>: Scan the current page for video elements and enable the interactive "Pick on page" video selector when you use the extension.</li>
+        <li><code>downloads</code>: Start, monitor live progress and remaining time, pause, resume, cancel, and save downloaded videos to your device.</li>
+        <li><code>offscreen</code> (Chrome): Locally assemble and remux segmented streams (such as HLS/M3U8) into a playable video file without sending data externally.</li>
+        <li><code>storage</code>: Store your local settings, download history, Free-tier daily limit counter, and optional Pro license status on your device.</li>
+        <li><code>tabs</code>: Match detected media streams to the active browser tab and support same-origin page fetches when required by a site.</li>
+        <li><code>sidePanel</code> (Chrome) / <code>sidebar_action</code> (Firefox): Display the Flash Video Downloader interface in the browser's side panel.</li>
+        <li><code>contextMenus</code>: Provide right-click menu access to open the extension.</li>
+      </ul>
+
+      <h2>4. Third-Party Services</h2>
+      <ul>
+        <li><strong>Pro license verification (Cloudflare Worker, Pro users only):</strong> If you enter an optional Pro license key, the extension sends only a one-way SHA-256 hash of that key to <code>fvd-license.bynrnworld.workers.dev</code> to confirm whether the key is valid. No browsing history, video URLs, or personal profile data is sent. Free-tier users do not contact this service.</li>
+        <li><strong>Optional Pro purchase (Ko-fi):</strong> If you choose to buy a Pro license, payment is handled externally on Ko-fi under Ko-fi's and its payment processors' own privacy policies.</li>
+        <li><strong>Bundled Free-tier banners &amp; links:</strong> Free-tier promotional banners and "More tools" links are bundled inside the extension with no third-party ad networks or tracking pixels. Clicking a link opens that external website (or browser store page) in a new tab under its own privacy policy.</li>
+      </ul>
+
+      <h2>5. How to Delete Your Local Data</h2>
+      <ul>
+        <li><strong>Clear download history:</strong> Open Flash Video Downloader &rarr; <strong>Settings</strong> &rarr; <strong>Clear History</strong> at any time. Automatic deletion of history older than 24 hours is enabled by default.</li>
+        <li><strong>Remove all extension data:</strong> Uninstalling Flash Video Downloader from Chrome or Firefox permanently removes all locally stored settings, history, folder references, and license data from your browser.</li>
+      </ul>
+
+      <h2>6. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy or your data rights (including under GDPR), contact
+        <strong>nRn World</strong> at <a href="mailto:bynrnworld@gmail.com">bynrnworld@gmail.com</a>.
+      </p>
+
+      <footer>
+        &copy; 2026 nRn World &middot; Flash Video Downloader Privacy Policy
+      </footer>
+    </main>
+  </body>
+</html>
