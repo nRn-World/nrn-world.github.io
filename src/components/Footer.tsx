@@ -55,6 +55,13 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConnect, onOpenAbout }) =>
           </a>
 
           <a
+            href="/about/"
+            className="text-blue-400 hover:text-blue-300 font-semibold transition-colors shrink-0"
+          >
+            {t('footer.about')}
+          </a>
+
+          <a
             href="/contact/"
             className="hover:text-blue-400 transition-colors shrink-0"
           >
@@ -84,22 +91,6 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConnect, onOpenAbout }) =>
             className="hover:text-blue-400 transition-colors shrink-0"
           >
             {t('footer.privacy')}
-          </a>
-        </div>
-
-        {/* About + contact — only row below */}
-        <div className="flex flex-wrap items-center justify-center gap-3 mt-1.5 text-xs tracking-wide text-white/65 font-mono">
-          <a
-            href="/about/"
-            className="text-blue-400 hover:text-blue-300 font-semibold transition-colors shrink-0"
-          >
-            {t('footer.about')}
-          </a>
-          <a
-            href="/contact/"
-            className="text-white/75 hover:text-blue-400 transition-colors shrink-0"
-          >
-            {t('footer.contact')}
           </a>
         </div>
       </div>

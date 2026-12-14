@@ -7,6 +7,7 @@ import { ProjectCard } from './components/ProjectCard';
 import { ProjectShowcase } from './components/ProjectShowcase';
 import { IntroVideo } from './components/IntroVideo';
 import { PressSection } from './components/PressSection';
+import { HomeIntroBlurb } from './components/HomeIntroBlurb';
 import { triggerDirectDownload, ActiveDownload } from './utils/downloadHelper';
 import { syncProjectsWithGitHub, mergeGithubStatsPayload, type GithubStatsPayload } from './services/githubService';
 import { fetchGithubActivity, GithubActivityPayload } from './services/githubActivityService';
@@ -317,13 +318,19 @@ export default function App() {
       }
 
       const parts = window.location.pathname.replace(/^\/+|\/+$/g, '').split('/');
+      // Never redirect /SecretPrompts/ to misspelled /SecretPromts/; redirect the typo instead
+      if (parts.length >= 1 && parts[0].toLowerCase() === 'secretpromts') {
+        const rest = parts.slice(1).join('/');
+        window.location.replace(`/SecretPrompts/${rest ? `${rest}/` : ''}`);
+        return;
+      }
       // Lowercase /sitescannerpro → /SiteScannerPro/ (GitHub Pages project site)
       if (parts.length === 1 && parts[0] && parts[0] !== 'p') {
         const fromRoot = findProjectBySlug(projects, parts[0]);
         if (fromRoot?.liveDemoUrl?.startsWith(window.location.origin)) {
-          const repo = fromRoot.githubUrl.replace(/\/+$/, '').split('/').pop();
-          if (repo && parts[0] !== repo) {
-            window.location.replace(`/${repo}/`);
+          const livePath = new URL(fromRoot.liveDemoUrl).pathname.replace(/^\/+|\/+$/g, '');
+          if (livePath && parts[0] !== livePath) {
+            window.location.replace(`/${livePath}/`);
             return;
           }
         }
@@ -667,6 +674,9 @@ export default function App() {
                 ))}
               </section>
             ))}
+
+          {/* Compact natural introduction (~200 words) matching existing card style */}
+          <HomeIntroBlurb />
         </main>
       )}
 

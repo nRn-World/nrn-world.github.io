@@ -1,0 +1,12 @@
+/no-download-video-downloader /no-download-button/ 301
+/no-download-video-downloader/ /no-download-button/ 301
+/parkering-stockholm-guide /parkering-stockholm/ 301
+/parkering-stockholm-guide/ /parkering-stockholm/ 301
+/hide-bookmarks-bar /hide-bookmarks-chrome/ 301
+/hide-bookmarks-bar/ /hide-bookmarks-chrome/ 301
+/sticky-note-chrome-extension /sticky-note-on-a-webpage/ 301
+/sticky-note-chrome-extension/ /sticky-note-on-a-webpage/ 301
+/SecretPromts /SecretPrompts/ 301
+/SecretPromts/* /SecretPrompts/:splat 301
+/p/secretpromts /p/secretprompts/ 301
+/p/secretpromts/ /p/secretprompts/ 301

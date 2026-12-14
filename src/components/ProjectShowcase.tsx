@@ -188,7 +188,7 @@ const Rail: React.FC<RailProps> = ({ group, projects, onSelect }) => {
         tabIndex={0}
         role="region"
         aria-label={localizeCategory(group.key)}
-        className={`flex snap-x snap-mandatory gap-4 overflow-x-auto pb-3 scrollbar-hide focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/60 rounded-[28px] ${grabbing ? 'cursor-grabbing select-none' : 'cursor-grab'}`}
+        className={`flex max-w-full snap-x snap-mandatory gap-4 overflow-x-auto pb-3 scrollbar-hide focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/60 rounded-[28px] ${grabbing ? 'cursor-grabbing select-none' : 'cursor-grab'}`}
       >
         {projects.map((project, i) => {
           const tags = (project.tags ?? []).slice(0, 3);
@@ -230,7 +230,7 @@ const Rail: React.FC<RailProps> = ({ group, projects, onSelect }) => {
                   />
                 )}
               </div>
-              <div className="order-2 flex flex-nowrap items-center gap-2 pt-5 md:order-3 md:col-span-2">
+              <div className="order-2 flex flex-wrap items-center gap-2 pt-5 md:order-3 md:col-span-2">
                 <a
                   href={getProjectPath(project)}
                   onClick={(e) => {

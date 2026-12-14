@@ -82,6 +82,25 @@ export const ProjectEditorialBlocks: React.FC<ProjectEditorialBlocksProps> = ({
             <p className="text-neutral-200 font-inter text-[15px] leading-relaxed">
               {editorial.privacyAndLawfulUse}
             </p>
+            {projectId === 'secret-prompts' && (
+              <p className="mt-3 pt-3 border-t border-blue-500/20 text-sm text-neutral-200 flex flex-wrap items-center gap-x-4 gap-y-2">
+                <a
+                  href="/SecretPrompts/dmca/"
+                  className="text-amber-300 hover:text-amber-200 font-semibold underline"
+                >
+                  Report Content / DMCA
+                </a>
+                <a href="/SecretPrompts/terms/" className="text-blue-300 hover:text-blue-200 underline">
+                  SecretPrompts Terms
+                </a>
+                <a href="/SecretPrompts/privacy/" className="text-blue-300 hover:text-blue-200 underline">
+                  SecretPrompts Privacy
+                </a>
+                <a href="/SecretPrompts/contact/" className="text-blue-300 hover:text-blue-200 underline">
+                  Contact
+                </a>
+              </p>
+            )}
           </section>
 
           {editorial.faq.length > 0 && (
