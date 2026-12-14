@@ -87,11 +87,11 @@ export const svProjects: Record<string, ProjectTranslation> = {
       'NexNote erbjuder en ren och friktionsfri skrivmiljö för utvecklare, forskare och tekniska skribenter.\n\nHöjdpunkter:\n• Omedelbar KaTeX-matematik och Mermaid-diagram: Delad skärm med snabb rendering.\n• Markdown-valv i klartext: Lagrar filer direkt med omedelbar export.\n• Vim- och Emacs-kortkommandon: Fullständig tangentbordsnavigering för power users.\n• Inget moln krävs: Helt privat och lokal offline-anteckning.',
   },
   'secret-prompts': {
-    name: 'SecretPromts',
+    name: 'SecretPrompts',
     tagline: 'Kurerad katalog, testare och optimeringsplats för AI-prompter.',
     description: 'Utforska, testa och kopiera högpresterande prompter för Claude, GPT, Gemini och open source-modeller med interaktiva variabler och kopieringsknappar.',
     detailedAbout:
-      'SecretPromts är en AI-ingenjörskatalog med beprövade systemprompter, säkerhetsfilter, kreativa skrivmallar och kodanalysprompter.\n\nHuvudfunktioner:\n• Beprövade systemprompter för Claude, GPT, Gemini och open source\n• Interaktiva variabler och snabb kopiering\n• Kreativa skrivmallar och kodanalysprompter\n• Testa och optimera prompter direkt i gränssnittet',
+      'SecretPrompts är en kurerad AI-promptkatalog med testade bildprompter, modellinställningar, variationer och förväntade resultat.\n\nHuvudfunktioner:\n• Testade originalprompter för Midjourney, Gemini, ChatGPT och DALL-E\n• Egen detaljsida för varje prompt med syfte, inställningar och variationer\n• Varumärkesfria formuleringar och enkel kopiering med ett klick\n• Tydliga sidor för villkor, integritet, kontakt och DMCA',
   },
   'site-scanner-pro': {
     name: 'SiteScannerPro',

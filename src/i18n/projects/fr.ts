@@ -77,10 +77,10 @@ export const frProjects: Record<string, ProjectTranslation> = {
     detailedAbout: 'NexNote offre un environnement d\'écriture propre et sans friction pour les développeurs, chercheurs et rédacteurs techniques.\n\nPoints forts :\n• Mathématiques KaTeX et diagrammes Mermaid instantanés : Aperçu en direct en écran partagé avec rendu haute vitesse.\n• Coffre Markdown en texte brut : Stocke vos fichiers directement avec export instantané.\n• Modes Vim et Emacs : Navigation complète au clavier pour les utilisateurs avancés.\n• Aucun cloud requis : Prise de notes entièrement privée et locale hors ligne.',
   },
   'secret-prompts': {
-    name: 'SecretPromts',
+    name: 'SecretPrompts',
     tagline: 'Répertoire curaté de découverte de prompts IA, testeur et espace d\'optimisation.',
     description: 'Explorez, testez et copiez des prompts performants pour Claude, GPT, Gemini et les modèles open source avec des variables interactives et des actions de copie.',
-    detailedAbout: 'SecretPromts est un répertoire d\'ingénierie IA proposant des prompts système éprouvés, des filtres de sécurité anti-jailbreak, des modèles d\'écriture créative et des prompts d\'analyse de code.',
+    detailedAbout: 'SecretPrompts est une bibliothèque éditoriale de prompts image IA avec paramètres recommandés, variations pratiques et résultats attendus.',
   },
   'site-scanner-pro': {
     name: 'SiteScannerPro',

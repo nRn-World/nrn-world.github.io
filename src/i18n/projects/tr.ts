@@ -87,11 +87,11 @@ export const trProjects: Record<string, ProjectTranslation> = {
       'NexNote, geliştiriciler, araştırmacılar ve teknik yazarlar için temiz ve sürtünmesiz bir yazma ortamı sunar.\n\nÖne çıkanlar:\n• Anlık KaTeX Matematik ve Mermaid Diyagramları: Yüksek hızlı oluşturma ile bölünmüş ekran canlı önizleme.\n• Düz Metin Markdown Kasası: Dosyalarınızı doğrudan saklar ve anında dışa aktarır.\n• Vim ve Emacs Tuş Bağlama Modları: İleri düzey kullanıcılar için tam klavye navigasyonu.\n• Sıfır Bulut Gereksinimi: Tamamen özel ve yerel çevrimdışı not alma.',
   },
   'secret-prompts': {
-    name: 'SecretPromts',
+    name: 'SecretPrompts',
     tagline: 'Özenle seçilmiş yapay zeka prompt keşif dizini, test aracı ve optimizasyon oyun alanı.',
     description: 'Claude, GPT, Gemini ve açık kaynak modeller için etkileşimli değişkenler ve kopyalama eylemleriyle yüksek performanslı promptları keşfedin, test edin ve kopyalayın.',
     detailedAbout:
-      'SecretPromts, savaşta test edilmiş sistem promptları, jailbreak güvenlik filtreleri, yaratıcı yazım şablonları ve kod analizi promptları sunan bir yapay zeka mühendisliği dizinidir.\n\nÖne çıkanlar:\n• Claude, GPT, Gemini ve açık kaynak modeller için promptlar\n• Etkileşimli değişkenlerle canlı test ortamı\n• Yaratıcı yazım ve kod analizi şablonları\n• Tek tıkla kopyalama ve optimizasyon araçları',
+      'SecretPrompts, önerilen model ayarları, pratik varyasyonlar ve beklenen sonuçlarla birlikte orijinal yapay zeka görsel prompt kütüphanesidir.',
   },
   'site-scanner-pro': {
     name: 'SiteScannerPro',

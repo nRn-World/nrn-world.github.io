@@ -830,7 +830,7 @@ Play instantly in the browser, or install it to your home screen and keep growin
         items: ['Live web release on Vercel with copyable prompt templates']
       }
     ],
-    githubUrl: 'https://github.com/nRn-World/SecretPromts',
+    githubUrl: 'https://github.com/nRn-World/SecretPrompts',
     license: 'MIT License',
     maintainer: 'nRnWorld',
     lastUpdated: 'Live Online',
