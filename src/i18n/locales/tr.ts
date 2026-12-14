@@ -52,7 +52,7 @@ export const trUi = deepMerge(enUi, {
     interview: {
       quote: 'Kendi ihtiyacın için geliştirdiğin bir hizmet varsa, aynı ihtiyacı taşıyan daha çok kişi olduğu kesindir.',
       intro:
-        'Robin Ayzit kısa süre önce yapay zekâyla geliştirdiği bir şeyden ilk ödemelerini aldı: video indiren bir tarayıcı eklentisi. Nasıl bir duygu olduğunu ve neyin onu kazanç getirmeye başlattığını altı soruda sorduk.',
+        'nRnWorld kısa süre önce yapay zekâ destekli bir projeden ilk ödemelerini aldı: açık videoları kaydetmeye yarayan bir tarayıcı eklentisi. Deneyim ve öğrenilen dersler üzerine altı soru.',
       q1: 'Kimsin ve yapay zekâyla geliştirmeye nasıl başladın?',
       a1: 'Teknolojiye, veriye ve artık yapay zekâya büyük ilgi duyan, yakında 40 yaşına girecek bir babayım. Pozitif biriyim ve mümkün olduğunca çok şeye yetişmeye çalışıyorum.',
       q2: 'İnsanların para ödediği şey ne?',
@@ -71,13 +71,13 @@ export const trUi = deepMerge(enUi, {
     show: 'Vibecodepodden',
     episodeTitle: 'Kendi yaptığın bir şeyden para kazanma hissi',
     description:
-      "Robin Ayzit bir veri merkezinde tesis teknisyeni olarak çalışıyor ve altı aylık vibecoding sürecinde kendi ihtiyacından 600'den fazla kullanıcıya ulaşan bir tarayıcı eklentisine vardı. Neyin işe yaradığını, neyin yaramadığını ve sırada ne olduğunu anlatıyor.",
+      'nRnWorld kişisel bir iş akışı ihtiyacından yola çıkarak açık araçlar ve tarayıcı eklentileri yayınladı. Bölümde neyin işe yaradığı, neyin yaramadığı ve sırada ne olduğu ele alınıyor.',
     published: '1 Kas 2026',
     length: '37 dk',
     playHint: 'Bölümü izle',
-    playLabel: 'Robin Ayzit ile Vibecodepodden bölümünü oynat',
+    playLabel: 'nRnWorld ile Vibecodepodden bölümünü oynat',
     topicsTitle: 'Bu bölümde',
-    topic1: 'Robin nasıl başladı ve hangi yapay zekâ aracını ne için kullanıyor',
+    topic1: 'nRnWorld nasıl başladı ve hangi yapay zekâ araçları ne için kullanılıyor',
     topic2: 'Flash Video Downloader - fikir, geliştirme ve canlı demo',
     topic3: 'İlk ödeme, ücretsiz ile Pro arasındaki fark ve tek seferlik satın almalar',
     topic4: 'Geliştirirken yapay zekânın hâlâ kötü olduğu noktalar',

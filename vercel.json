@@ -16,7 +16,7 @@
         { "key": "X-Frame-Options", "value": "DENY" },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-1Rt1/QGo0XgGrwMB6cLzisKDshO44LrxIFz3Xujxj+w=' 'sha256-CdHOkfUjBCOsGefjzB82FD5nJnQ7tcfhyJSXfpXDIZA=' 'sha256-G1GGYRCjNbyBB87LhjH4SKehUDebF1aVyPppP9Ms1Uo=' 'sha256-jveHe/YsQO9sVx/xjznr2du+4Df6v9LDKE/nqdkaSg4=' 'sha256-lzKtTsa8dj2nRtd5NyaJ7nGtk8Q6ytjCj6NG2s1Ad8U=' 'sha256-rsABVpoa8rsxHwOwvoPydZVWu3cRY/fLqNi1blKCynk=' 'sha256-y6uhOGrkaon0f6MDUfoecOvHmLGzu+Gf4rnl1xkYV5Q=' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://adservice.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://js.hcaptcha.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://raw.githubusercontent.com https://opengraph.githubassets.com https://media.gitgit.me https://www.googletagmanager.com https://www.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.hcaptcha.com; font-src 'self' data:; connect-src 'self' https://api.web3forms.com https://hcaptcha.com https://*.hcaptcha.com https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://adservice.google.com https://prod.spline.design https://*.spline.design https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google; media-src 'self' blob: https://media.gitgit.me; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://hcaptcha.com https://*.hcaptcha.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+          "value": "default-src 'self'; script-src 'self' 'sha256-/NnEQ1KfiId80wbCCohzezRhhODqXl8/3LkKB7ckijs=' 'sha256-1Rt1/QGo0XgGrwMB6cLzisKDshO44LrxIFz3Xujxj+w=' 'sha256-CdHOkfUjBCOsGefjzB82FD5nJnQ7tcfhyJSXfpXDIZA=' 'sha256-G1GGYRCjNbyBB87LhjH4SKehUDebF1aVyPppP9Ms1Uo=' 'sha256-jveHe/YsQO9sVx/xjznr2du+4Df6v9LDKE/nqdkaSg4=' 'sha256-lzKtTsa8dj2nRtd5NyaJ7nGtk8Q6ytjCj6NG2s1Ad8U=' 'sha256-rsABVpoa8rsxHwOwvoPydZVWu3cRY/fLqNi1blKCynk=' 'sha256-y6uhOGrkaon0f6MDUfoecOvHmLGzu+Gf4rnl1xkYV5Q=' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://adservice.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://fundingchoicesmessages.google.com https://js.hcaptcha.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://raw.githubusercontent.com https://opengraph.githubassets.com https://media.gitgit.me https://www.googletagmanager.com https://www.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://fundingchoicesmessages.google.com https://*.hcaptcha.com; font-src 'self' data:; connect-src 'self' https://api.web3forms.com https://hcaptcha.com https://*.hcaptcha.com https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://adservice.google.com https://prod.spline.design https://*.spline.design https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://fundingchoicesmessages.google.com; media-src 'self' blob: https://media.gitgit.me; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://fundingchoicesmessages.google.com https://hcaptcha.com https://*.hcaptcha.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
         },
         {
           "key": "Strict-Transport-Security",
@@ -83,10 +83,6 @@
     {
       "source": "/Foodtruckkollen/:path*",
       "destination": "https://foodtruckkollen.vercel.app/Foodtruckkollen/:path*"
-    },
-    {
-      "source": "/((?!api/|assets/|.*\\.(?:txt|xml|json|ico|png|gif|svg|webp|webmanifest|mp4|woff2|woff|ttf)).*)",
-      "destination": "/index.html"
     }
   ],
   "redirects": [
@@ -94,6 +90,66 @@
       "source": "/:path*",
       "has": [{ "type": "host", "value": "www.nrnworld.one" }],
       "destination": "https://nrnworld.one/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/no-download-video-downloader",
+      "destination": "/no-download-button/",
+      "permanent": true
+    },
+    {
+      "source": "/no-download-video-downloader/",
+      "destination": "/no-download-button/",
+      "permanent": true
+    },
+    {
+      "source": "/parkering-stockholm-guide",
+      "destination": "/parkering-stockholm/",
+      "permanent": true
+    },
+    {
+      "source": "/parkering-stockholm-guide/",
+      "destination": "/parkering-stockholm/",
+      "permanent": true
+    },
+    {
+      "source": "/hide-bookmarks-bar",
+      "destination": "/hide-bookmarks-chrome/",
+      "permanent": true
+    },
+    {
+      "source": "/hide-bookmarks-bar/",
+      "destination": "/hide-bookmarks-chrome/",
+      "permanent": true
+    },
+    {
+      "source": "/sticky-note-chrome-extension",
+      "destination": "/sticky-note-on-a-webpage/",
+      "permanent": true
+    },
+    {
+      "source": "/sticky-note-chrome-extension/",
+      "destination": "/sticky-note-on-a-webpage/",
+      "permanent": true
+    },
+    {
+      "source": "/SecretPromts",
+      "destination": "/SecretPrompts/",
+      "permanent": true
+    },
+    {
+      "source": "/SecretPromts/:path*",
+      "destination": "/SecretPrompts/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/p/secretpromts",
+      "destination": "/p/secretprompts/",
+      "permanent": true
+    },
+    {
+      "source": "/p/secretpromts/",
+      "destination": "/p/secretprompts/",
       "permanent": true
     }
   ]

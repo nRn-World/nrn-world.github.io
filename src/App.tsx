@@ -205,8 +205,9 @@ export default function App() {
     };
   }, []);
 
-  // Selected project for full detail page
+  // Selected project for full detail page, plus real 404 state for unknown URLs
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+  const [isNotFound, setIsNotFound] = useState(false);
 
   // Keep selectedProject in sync with updated & localized projects list
   useEffect(() => {
@@ -338,13 +339,24 @@ export default function App() {
       if (slug) {
         const found = findProjectBySlug(projects, slug);
         if (found) {
+          setIsNotFound(false);
           setSelectedProject(found);
           window.scrollTo({ top: 0, behavior: 'smooth' });
           return;
         }
-        history.replaceState(null, '', '/');
+        setSelectedProject(null);
+        setIsNotFound(true);
+        return;
       }
 
+      const cleanPath = window.location.pathname.replace(/^\/+|\/+$/g, '');
+      if (cleanPath && cleanPath !== 'index.html') {
+        setSelectedProject(null);
+        setIsNotFound(true);
+        return;
+      }
+
+      setIsNotFound(false);
       setSelectedProject(null);
     };
 
@@ -358,12 +370,14 @@ export default function App() {
   }, [selectedProject]);
 
   const handleSelectProject = (project: Project) => {
+    setIsNotFound(false);
     setSelectedProject(project);
     history.pushState(null, '', getProjectPath(project));
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleBackToHub = () => {
+    setIsNotFound(false);
     setSelectedProject(null);
     history.pushState(null, '', '/');
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -473,7 +487,30 @@ export default function App() {
         />
 
         {/* Main View Router */}
-        {selectedProject ? (
+        {isNotFound ? (
+          <main id="main-content" className="flex-grow w-full max-w-2xl mx-auto px-4 py-20 text-center">
+            <h1 className="font-sora text-3xl sm:text-4xl font-extrabold text-white mb-4">
+              404 – Page Not Found
+            </h1>
+            <p className="text-base text-neutral-300 mb-8 leading-relaxed">
+              The page or project URL you requested does not exist on nrnworld.one.
+            </p>
+            <div className="flex flex-wrap justify-center gap-3">
+              <button
+                onClick={handleBackToHub}
+                className="min-h-[44px] px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm cursor-pointer"
+              >
+                Back to Projects
+              </button>
+              <a
+                href="/guides/"
+                className="min-h-[44px] inline-flex items-center px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-sm"
+              >
+                Browse Guides
+              </a>
+            </div>
+          </main>
+        ) : selectedProject ? (
           <div id="main-content" tabIndex={-1} className="focus:outline-none flex-grow">
             <Suspense fallback={<div className="min-h-[50vh]" aria-hidden />}>
               <ProjectDetailView

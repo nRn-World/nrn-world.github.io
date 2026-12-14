@@ -53,7 +53,7 @@ export const frUi = deepMerge(enUi, {
       quote:
         "Si vous avez vous-même besoin du service que vous avez créé, il y aura forcément d'autres personnes avec le même besoin.",
       intro:
-        "Robin Ayzit vient de recevoir ses premiers paiements pour quelque chose qu'il a créé avec l'IA : une extension de navigateur qui télécharge des vidéos. Nous lui avons posé six questions sur ce que cela fait et sur ce qui a fait décoller les revenus.",
+        "nRnWorld vient de recevoir ses premiers paiements pour un projet créé avec l'IA : une extension de navigateur pour enregistrer des vidéos ouvertes. Six questions sur l'expérience et les leçons apprises.",
       q1: "Qui es-tu, et comment en es-tu venu à créer avec l'IA ?",
       a1: "Un père bientôt quadragénaire, très intéressé par la technique, les données et désormais l'IA. Je suis positif et j'essaie d'en faire le maximum.",
       q2: "Qu'as-tu créé pour lequel les gens paient ?",
@@ -72,13 +72,13 @@ export const frUi = deepMerge(enUi, {
     show: 'Vibecodepodden',
     episodeTitle: "La sensation de gagner de l'argent avec quelque chose que l'on a créé soi-même",
     description:
-      "Robin Ayzit est technicien de maintenance dans un centre de données et est passé de son propre besoin à une extension de navigateur utilisée par plus de 600 personnes en six mois de vibecoding. Il raconte ce qui a marché, ce qui n'a pas marché et la suite.",
+      "nRnWorld est passé d'un besoin personnel à la publication d'outils ouverts et d'extensions de navigateur. L'épisode revient sur ce qui a marché, ce qui n'a pas marché et la suite.",
     published: '1 nov. 2026',
     length: '37 min',
     playHint: "Voir l'épisode",
-    playLabel: "Lire l'épisode de Vibecodepodden avec Robin Ayzit",
+    playLabel: "Lire l'épisode de Vibecodepodden avec nRnWorld",
     topicsTitle: 'Dans cet épisode',
-    topic1: "Comment Robin a démarré et quels outils d'IA il utilise pour quoi",
+    topic1: "Comment nRnWorld a démarré et quels outils d'IA sont utilisés",
     topic2: "Flash Video Downloader : l'idée, le développement et une démo en direct",
     topic3: 'Le premier paiement, gratuit contre Pro et les achats uniques',
     topic4: "Ce dans quoi l'IA reste mauvaise quand on crée",

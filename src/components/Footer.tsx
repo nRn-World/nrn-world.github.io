@@ -47,12 +47,19 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConnect, onOpenAbout }) =>
             <span className="hidden sm:inline">{t('footer.kofiLabel')}</span>
           </a>
 
-          <button
-            onClick={onOpenConnect}
-            className="hover:text-blue-400 transition-colors cursor-pointer shrink-0"
+          <a
+            href="/guides/"
+            className="hover:text-blue-400 transition-colors shrink-0"
+          >
+            Guides
+          </a>
+
+          <a
+            href="/contact/"
+            className="hover:text-blue-400 transition-colors shrink-0"
           >
             {t('footer.contact')}
-          </button>
+          </a>
 
           <a
             href={GITHUB_PROFILE_URL}
@@ -66,6 +73,13 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConnect, onOpenAbout }) =>
           </a>
 
           <a
+            href="/terms/"
+            className="hover:text-blue-400 transition-colors shrink-0"
+          >
+            Terms
+          </a>
+
+          <a
             href="/privacy/"
             className="hover:text-blue-400 transition-colors shrink-0"
           >
@@ -75,20 +89,18 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConnect, onOpenAbout }) =>
 
         {/* About + contact — only row below */}
         <div className="flex flex-wrap items-center justify-center gap-3 mt-1.5 text-xs tracking-wide text-white/65 font-mono">
-          <button
-            type="button"
-            onClick={onOpenAbout}
-            className="text-blue-400 hover:text-blue-300 font-semibold transition-colors cursor-pointer shrink-0"
+          <a
+            href="/about/"
+            className="text-blue-400 hover:text-blue-300 font-semibold transition-colors shrink-0"
           >
             {t('footer.about')}
-          </button>
-          <button
-            type="button"
-            onClick={onOpenConnect}
-            className="text-white/75 hover:text-blue-400 transition-colors cursor-pointer shrink-0"
+          </a>
+          <a
+            href="/contact/"
+            className="text-white/75 hover:text-blue-400 transition-colors shrink-0"
           >
             {t('footer.contact')}
-          </button>
+          </a>
         </div>
       </div>
 

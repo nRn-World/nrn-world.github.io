@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Technical Website Audit Checklist: SEO, Headers, and Core Web Vitals | nRnWorld</title>
+    <meta name="description" content="A practical pre-launch checklist covering canonical URLs, clean sitemaps, real HTTP 404 responses, security headers, and 360px mobile readability." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="canonical" href="https://nrnworld.one/guides/website-seo-security-audit-checklist/" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico?v=4" />
+    <link rel="stylesheet" href="/site-chrome.css" />
+    <meta name="google-adsense-account" content="ca-pub-2518752253653498" />
+    <script
+      async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2518752253653498"
+      crossorigin="anonymous"
+    ></script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Technical Website Audit Checklist: SEO, Headers, and Core Web Vitals","description":"A practical pre-launch checklist covering canonical URLs, clean sitemaps, real HTTP 404 responses, security headers, and 360px mobile readability.","url":"https://nrnworld.one/guides/website-seo-security-audit-checklist/","datePublished":"2026-12-14","dateModified":"2026-12-14","author":{"@type":"Organization","name":"nRnWorld","url":"https://nrnworld.one/"},"publisher":{"@type":"Organization","name":"nRnWorld","url":"https://nrnworld.one/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why is a soft 404 worse than a real HTTP 404?","acceptedAnswer":{"@type":"Answer","text":"A real 404 tells crawlers a URL does not exist. A soft 404 returns HTTP 200 with duplicate homepage markup, which looks like thin or duplicated content across broken links."}},{"@type":"Question","name":"Should ads.txt and robots.txt be listed in sitemap.xml?","acceptedAnswer":{"@type":"Answer","text":"No. Sitemaps should only contain canonical, indexable HTML pages meant for human readers."}}]}</script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-brand" href="/">
+          <img src="/logo-v4.webp" alt="nRnWorld logo" width="32" height="32" />
+          n<span>R</span>nWorld
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="/">Projects</a>
+          <a href="/guides/" aria-current="page">Guides</a>
+          <a href="/SecretPrompts/">SecretPrompts</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-wrap">
+      <p style="font-size: 0.85rem; color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px;">
+        <a href="/guides/" style="text-decoration: none;">Guides</a> · Web Quality
+      </p>
+      <h1>Technical Website Audit Checklist: SEO, Headers, and Core Web Vitals</h1>
+      <p class="lead">Single-page apps and static sites frequently fail search indexing or advertising reviews because of small technical oversights: soft 404s, duplicate sitemap URLs, missing trust pages, or unreadable mobile contrast.</p>
+      <p class="meta-bar">Published by nRnWorld · Updated December 14, 2026 · Related tool: <a href="/p/sitescannerpro/">SiteScannerPro</a></p>
+
+      <h2>The Problem</h2>
+      <p>Many modern hosting templates include a catch-all rewrite that serves index.html for every unknown path. While convenient for client-side routing, it causes broken URLs to return HTTP 200 with homepage content — a classic soft-404 signal that wastes crawl budget and hurts content quality evaluations.</p>
+
+      <h2>Step-by-Step Solution</h2>
+      <ol>
+        <li>Verify HTTP status codes: test a nonexistent URL (for example /this-page-does-not-exist/) and confirm the server returns HTTP 404 with a dedicated 404 page instead of the homepage.</li>
+        <li>Audit sitemap.xml: ensure every listed URL returns HTTP 200, matches its own &lt;link rel=&quot;canonical&quot;&gt; tag, and has no duplicate root/subpath versions of the same content.</li>
+        <li>Check essential trust and policy pages: confirm About, Contact, Privacy Policy, and Terms of Use exist at real standalone URLs linked in the global footer.</li>
+        <li>Inspect security headers: confirm Strict-Transport-Security (HSTS), X-Content-Type-Options: nosniff, Referrer-Policy, and a valid Content-Security-Policy (CSP) that allows required analytics or consent scripts.</li>
+        <li>Test at 360px mobile width: check that body text is at least 15–16px, contrast is legible, tap targets are at least 44px high, and there is zero horizontal scrolling. Use SiteScannerPro to automate routine header and metadata checks.</li>
+      </ol>
+
+      <div class="callout">
+        <h3>Related nRnWorld Tool: SiteScannerPro</h3>
+        <p>Want to put this workflow into practice? Read the full documentation, features, and limitations on the <a href="/p/sitescannerpro/"><strong>SiteScannerPro product page →</strong></a>.</p>
+      </div>
+
+      <h2>Limitations &amp; Things to Watch Out For</h2>
+      <ul>
+        <li>Passing automated header and Lighthouse checks does not replace original, helpful writing. Search engines and review teams evaluate real editorial depth first.</li>
+        <li>Overly strict CSP policies can silently block legitimate consent management scripts if third-party consent domains are omitted.</li>
+      </ul>
+
+      <div class="callout callout--warn">
+        <h3>Privacy &amp; Lawful Use</h3>
+        <p style="margin-bottom: 0;">Run automated website audits only against domains you own, manage, or have explicit permission to test.</p>
+      </div>
+
+      <h2>Frequently Asked Questions</h2>
+      <details open>
+        <summary>Why is a soft 404 worse than a real HTTP 404?</summary>
+        <p>A real 404 tells crawlers a URL does not exist. A soft 404 returns HTTP 200 with duplicate homepage markup, which looks like thin or duplicated content across broken links.</p>
+      </details>
+      <details>
+        <summary>Should ads.txt and robots.txt be listed in sitemap.xml?</summary>
+        <p>No. Sitemaps should only contain canonical, indexable HTML pages meant for human readers.</p>
+      </details>
+
+      <p style="margin-top: 2em;"><a class="btn btn--ghost" href="/guides/">← Browse all nRnWorld Guides</a></p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <span>© 2026 nRnWorld</span>
+        <nav class="site-footer__links" aria-label="Footer navigation">
+          <a href="/">Projects</a>
+          <a href="/guides/">Guides</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Contact</a>
+          <a href="/terms/">Terms</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://github.com/nRn-World" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

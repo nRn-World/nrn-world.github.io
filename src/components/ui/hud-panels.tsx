@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react';
-import { Facebook, Ghost, Github, Instagram } from 'lucide-react';
+import { Github, Globe, Instagram } from 'lucide-react';
 import { ALL_PROJECTS } from '@/data/projectsData';
 import { useI18n } from '@/i18n/context';
 
@@ -24,9 +24,9 @@ function Panel({ children }: { children: ReactNode }) {
 }
 
 const SOCIAL = [
-  { name: 'Instagram', href: 'https://www.instagram.com/RobinAyzit', Icon: Instagram },
-  { name: 'Facebook', href: 'https://www.facebook.com/RobinAyzit', Icon: Facebook },
-  { name: 'Snapchat', href: 'https://www.snapchat.com/add/RobinAyzit', Icon: Ghost },
+  { name: 'GitHub', href: 'https://github.com/nRn-World', Icon: Github },
+  { name: 'Instagram', href: 'https://www.instagram.com/bynrnworld', Icon: Instagram },
+  { name: 'Website', href: 'https://nrnworld.one/about/', Icon: Globe },
 ];
 
 function Row({ k, v, unit, action }: { k: string; v: string; unit?: string; action?: ReactNode }) {
@@ -52,8 +52,8 @@ function ProfilePanel() {
         <span>nRnWorld</span>
       </p>
       <ul className="mt-3 space-y-3">
-        <Row k={t('hud.name')} v="Robin Ayzit" />
-        <Row k={t('hud.born')} v="1986-12-16" />
+        <Row k={t('hud.name')} v="nRnWorld" />
+        <Row k={t('hud.born')} v="Stockholm, SE" />
         <Row
           k={t('hud.projectCount')}
           v={String(ALL_PROJECTS.length)}
@@ -79,8 +79,8 @@ function ProfilePanel() {
                 href={href}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`${name}: RobinAyzit`}
-                title={`${name}: RobinAyzit`}
+                aria-label={`${name}: nRnWorld`}
+                title={`${name}: nRnWorld`}
                 className="flex size-8 items-center justify-center rounded-[4px] border border-white/10 text-neutral-300 transition-colors hover:border-blue-400 hover:text-blue-400"
               >
                 <Icon className="size-4" />

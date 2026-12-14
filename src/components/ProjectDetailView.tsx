@@ -36,6 +36,7 @@ import { getEngagementMetric } from '../utils/projectEngagement';
 import { getProjectGalleryImages } from '../utils/projectImage';
 import { getGithubContributeUrl } from '../utils/githubLinks';
 import { AnimatedDownloadButton } from './AnimatedDownloadButton';
+import { ProjectEditorialBlocks } from './ProjectEditorialBlocks';
 
 interface ProjectDetailViewProps {
   project: Project;
@@ -191,19 +192,6 @@ export const ProjectDetailView: React.FC<ProjectDetailViewProps> = ({
         </button>
 
         <div className="flex items-center gap-3">
-          <button
-            onClick={() => onToggleStar && onToggleStar(project)}
-            className={`border px-4 py-2 rounded-lg flex items-center gap-2 transition-all text-xs font-mono cursor-pointer ${
-              isStarred
-                ? 'bg-amber-500/15 border-amber-400/50 text-amber-400 shadow-[0_0_15px_rgba(251,191,36,0.2)] font-bold'
-                : 'bg-white/5 border-white/10 text-white hover:text-amber-300 hover:border-amber-400/40'
-            }`}
-            title={t('detail.starTitle')}
-          >
-            <Star className={`w-4 h-4 ${isStarred ? 'fill-amber-400 text-amber-400' : 'text-amber-400'}`} />
-            <span>{(project.starsCount ?? 0).toLocaleString()} {isStarred ? t('detail.starred') : t('detail.starAction')}</span>
-          </button>
-
           <div className="relative group">
             <button
               onClick={handleShare}
@@ -280,29 +268,16 @@ export const ProjectDetailView: React.FC<ProjectDetailViewProps> = ({
 
               {/* Direct GitHub Link Button */}
               {!project.hideGithubLinks && (
-                <>
-                  <a
-                    href={project.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-1.5 px-3 rounded-full bg-white/5 hover:bg-white/15 border border-white/10 text-white/80 hover:text-white font-mono text-xs flex items-center gap-1.5 transition-colors cursor-pointer"
-                    title={t('detail.githubTitle')}
-                  >
-                    <ExternalLink className="w-3.5 h-3.5 text-blue-400" />
-                    <span>{t('detail.githubRepo')}</span>
-                  </a>
-
-                  <a
-                    href={getGithubContributeUrl(project.githubUrl)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-1.5 px-3 rounded-full bg-emerald-500/10 hover:bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 hover:text-emerald-200 font-mono text-xs flex items-center gap-1.5 transition-colors cursor-pointer"
-                    title={t('detail.contributeTitle', { name: project.name })}
-                  >
-                    <GitFork className="w-3.5 h-3.5" />
-                    <span>{t('detail.contributeGithub')}</span>
-                  </a>
-                </>
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-1.5 px-3 rounded-full bg-white/5 hover:bg-white/15 border border-white/10 text-white/85 hover:text-white font-mono text-xs flex items-center gap-1.5 transition-colors cursor-pointer"
+                  title={t('detail.githubTitle')}
+                >
+                  <ExternalLink className="w-3.5 h-3.5 text-blue-400" />
+                  <span>{t('detail.githubRepo')}</span>
+                </a>
               )}
             </div>
 
@@ -428,15 +403,18 @@ export const ProjectDetailView: React.FC<ProjectDetailViewProps> = ({
           )}
 
           {/* About Section */}
-          <section className="bg-[#121212] rounded-2xl p-6 md:p-8 border border-white/5">
-            <h2 className="font-sora text-xl font-bold mb-6 flex items-center gap-3 border-b border-white/5 pb-4 text-white">
+          <section className="bg-[#121212] rounded-2xl p-6 md:p-8 border border-white/10">
+            <h2 className="font-sora text-xl font-bold mb-6 flex items-center gap-3 border-b border-white/10 pb-4 text-white">
               <Info className="w-5 h-5 text-blue-400" />
               <span>{t('detail.about')}</span>
             </h2>
-            <div className="space-y-4 text-white/70 font-inter text-sm md:text-base leading-relaxed whitespace-pre-line">
+            <div className="space-y-4 text-neutral-200 font-inter text-[15px] md:text-base leading-relaxed whitespace-pre-line">
               {project.detailedAbout || project.description}
             </div>
           </section>
+
+          {/* Expanded Editorial Content, Privacy/Lawful Use, FAQ & Related Guides */}
+          <ProjectEditorialBlocks projectId={project.id} projectName={project.name} />
 
           {/* Technical Specifications Grid */}
           <section className="bg-[#121212] rounded-2xl p-6 md:p-8 border border-white/5">
@@ -761,112 +739,55 @@ export const ProjectDetailView: React.FC<ProjectDetailViewProps> = ({
                 </div>
               )}
 
-              {/* Extra Documentation & GitHub actions */}
-              <div className="pt-4 border-t border-white/5 flex flex-col gap-3 font-mono text-xs">
-                {!project.hideGithubLinks && (
-                  <div className="rounded-xl border border-emerald-500/20 bg-emerald-500/[0.06] p-3.5 flex flex-col gap-2.5">
-                    <p className="font-inter text-[11px] sm:text-xs text-white/65 leading-relaxed text-center sm:text-left">
-                      {t('detail.contributeInvite')}
-                    </p>
-                    <a
-                      href={getGithubContributeUrl(project.githubUrl)}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full p-2.5 rounded-lg flex items-center justify-center gap-2 transition-all font-mono text-xs font-bold border border-emerald-500/30 bg-emerald-500/10 hover:bg-emerald-500/15 text-emerald-300 cursor-pointer"
-                      title={t('detail.contributeTitle', { name: project.name })}
-                    >
-                      <GitFork className="w-4 h-4" />
-                      <span>{t('detail.contributeGithub')}</span>
-                    </a>
-                  </div>
-                )}
-
-                <button
-                  onClick={() => onToggleStar && onToggleStar(project)}
-                  className={`w-full p-2.5 rounded-lg flex items-center justify-center gap-2 transition-all font-mono text-xs font-bold border cursor-pointer ${
-                    isStarred
-                      ? 'bg-amber-500/20 border-amber-400/50 text-amber-300 shadow-[0_0_12px_rgba(251,191,36,0.25)]'
-                      : 'bg-amber-500/10 hover:bg-amber-500/15 border-amber-500/30 text-amber-300'
-                  }`}
-                >
-                  <Star className={`w-4 h-4 ${isStarred ? 'fill-amber-400 text-amber-400' : 'text-amber-400'}`} />
-                  <span>{isStarred ? t('detail.starred') : t('detail.starAction')} ({(project.starsCount ?? 0).toLocaleString()})</span>
-                </button>
-
+              {/* Minimal Documentation & Source Links (reduced boilerplate) */}
+              <div className="pt-4 border-t border-white/10 flex flex-col gap-3 font-mono text-xs">
                 <button
                   onClick={onOpenDocs}
-                  className="text-white/70 hover:text-blue-400 flex items-center gap-2 transition-colors text-left cursor-pointer"
+                  className="text-white/80 hover:text-blue-400 flex items-center gap-2 transition-colors text-left cursor-pointer min-h-[36px]"
                 >
                   <ShieldCheck className="w-4 h-4 text-blue-400" />
                   <span>{t('detail.installGuide')}</span>
                 </button>
 
                 {!project.hideGithubLinks && (
-                  <>
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="text-white/70 hover:text-blue-400 flex items-center gap-2 transition-colors"
-                    >
-                      <ExternalLink className="w-4 h-4 text-blue-400" />
-                      <span>{t('detail.sourceCode')}</span>
-                    </a>
-
-                    {/* Git Clone Snippet */}
-                    <div className="bg-[#0A0A0A] p-3 rounded-lg border border-white/10 flex items-center justify-between text-[11px] text-white/70">
-                      <span className="truncate font-mono mr-2 text-white/80">
-                        git clone {project.githubUrl}.git
-                      </span>
-                      <button
-                        onClick={handleCopyClone}
-                        className="p-1 hover:text-white text-white/60 transition-colors shrink-0 cursor-pointer"
-                        title={t('detail.cloneCopy')}
-                      >
-                        {copiedClone ? (
-                          <Check className="w-3.5 h-3.5 text-emerald-400" />
-                        ) : (
-                          <Copy className="w-3.5 h-3.5" />
-                        )}
-                      </button>
-                    </div>
-                  </>
+                  <a
+                    href={project.githubUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-white/80 hover:text-blue-400 flex items-center gap-2 transition-colors min-h-[36px]"
+                  >
+                    <ExternalLink className="w-4 h-4 text-blue-400" />
+                    <span>{t('detail.sourceCode')}</span>
+                  </a>
                 )}
               </div>
             </div>
 
-            {/* Metadata Card */}
-            <div className="bg-[#121212] rounded-2xl p-6 border border-white/5 space-y-4 font-inter text-sm">
-              <div className="flex justify-between border-b border-white/5 pb-2.5">
-                <span className="text-white/50 font-mono text-xs">{t('detail.license')}</span>
+            {/* Metadata Card — no weak "Stars: 0" or "Opens: 0" counters */}
+            <div className="bg-[#121212] rounded-2xl p-6 border border-white/10 space-y-4 font-inter text-sm">
+              <div className="flex justify-between border-b border-white/10 pb-2.5">
+                <span className="text-neutral-400 font-mono text-xs">{t('detail.license')}</span>
                 <span className="text-white font-medium">{project.license}</span>
               </div>
-              <div className="flex justify-between border-b border-white/5 pb-2.5">
-                <span className="text-white/50 font-mono text-xs">{t('detail.maintainer')}</span>
+              <div className="flex justify-between border-b border-white/10 pb-2.5">
+                <span className="text-neutral-400 font-mono text-xs">{t('detail.maintainer')}</span>
                 <span className="text-white font-medium">{project.maintainer}</span>
               </div>
-              <div className="flex justify-between border-b border-white/5 pb-2.5">
-                <span className="text-white/50 font-mono text-xs">{t('detail.lastUpdated')}</span>
+              <div className="flex justify-between border-b border-white/10 pb-2.5">
+                <span className="text-neutral-400 font-mono text-xs">{t('detail.lastUpdated')}</span>
                 <span className="text-white font-medium">{project.lastUpdated}</span>
               </div>
-              <div className="flex justify-between items-center border-b border-white/5 pb-2.5">
-                <span className="text-white/50 font-mono text-xs flex items-center gap-1.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
-                  {t('detail.stars')}
-                </span>
-                <span className="text-amber-300 font-mono font-bold">
-                  {starsCount.toLocaleString()}
-                </span>
-              </div>
-              <div className="flex justify-between items-center border-b border-white/5 pb-2.5">
-                <span className="text-white/50 font-mono text-xs flex items-center gap-1.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-                  {secondaryMetaLabel}
-                </span>
-                <span className="text-blue-400 font-mono font-bold">
-                  {githubSynced || engagement ? secondaryCount.toLocaleString() : '…'}
-                </span>
-              </div>
+              {project.downloadsCount > 0 && (
+                <div className="flex justify-between items-center border-b border-white/10 pb-2.5">
+                  <span className="text-neutral-400 font-mono text-xs flex items-center gap-1.5">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                    {t('detail.downloads')}
+                  </span>
+                  <span className="text-blue-400 font-mono font-bold">
+                    {project.downloadsCount.toLocaleString()}
+                  </span>
+                </div>
+              )}
 
               {project.systemRequirements && (
                 <div className="pt-3 border-t border-white/5 text-xs text-white/60 space-y-1 font-mono">

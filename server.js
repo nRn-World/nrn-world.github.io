@@ -1,5 +1,5 @@
 import express from 'express';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { config } from 'dotenv';
@@ -63,10 +63,38 @@ app.post('/api/engagement', (req, res) => {
   void handleEngagementRequest(req, res);
 });
 
+const PERMANENT_REDIRECTS = new Map([
+  ['/no-download-video-downloader', '/no-download-button/'],
+  ['/parkering-stockholm-guide', '/parkering-stockholm/'],
+  ['/hide-bookmarks-bar', '/hide-bookmarks-chrome/'],
+  ['/sticky-note-chrome-extension', '/sticky-note-on-a-webpage/'],
+  ['/SecretPromts', '/SecretPrompts/'],
+  ['/p/secretpromts', '/p/secretprompts/'],
+]);
+
+app.use((req, res, next) => {
+  const clean = req.path.length > 1 ? req.path.replace(/\/+$/, '') : req.path;
+  const target = PERMANENT_REDIRECTS.get(clean);
+  if (target) {
+    res.redirect(301, target);
+    return;
+  }
+  if (req.path.startsWith('/SecretPromts/')) {
+    res.redirect(301, req.path.replace('/SecretPromts/', '/SecretPrompts/'));
+    return;
+  }
+  next();
+});
+
+const secretPromptsDist = path.join(root, '..', 'SectretPromts', 'SecretPromts', 'dist');
+if (existsSync(secretPromptsDist)) {
+  app.use('/SecretPrompts', express.static(secretPromptsDist));
+}
+
 app.use(express.static(distPath));
 
-app.get('*', (_req, res) => {
-  res.sendFile(path.join(distPath, 'index.html'));
+app.use((_req, res) => {
+  res.status(404).sendFile(path.join(distPath, '404.html'));
 });
 
 app.listen(port, () => {

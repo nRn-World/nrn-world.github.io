@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>How Gapless Audio Playback Works on Windows (and Why Tracks Click) | nRnWorld</title>
+    <meta name="description" content="Learn why MP3 files insert silence between continuous tracks, how FLAC and LAME headers fix it, and how to build seamless mixes on Windows." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="canonical" href="https://nrnworld.one/guides/gapless-audio-playback-windows/" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico?v=4" />
+    <link rel="stylesheet" href="/site-chrome.css" />
+    <meta name="google-adsense-account" content="ca-pub-2518752253653498" />
+    <script
+      async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2518752253653498"
+      crossorigin="anonymous"
+    ></script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How Gapless Audio Playback Works on Windows (and Why Tracks Click)","description":"Learn why MP3 files insert silence between continuous tracks, how FLAC and LAME headers fix it, and how to build seamless mixes on Windows.","url":"https://nrnworld.one/guides/gapless-audio-playback-windows/","datePublished":"2026-12-14","dateModified":"2026-12-14","author":{"@type":"Organization","name":"nRnWorld","url":"https://nrnworld.one/"},"publisher":{"@type":"Organization","name":"nRnWorld","url":"https://nrnworld.one/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is crossfading the same as gapless playback?","acceptedAnswer":{"@type":"Answer","text":"No. Crossfading fades one track out while fading the next in, altering the original transition. True gapless playback plays the exact end sample of track 1 followed immediately by the first sample of track 2."}},{"@type":"Question","name":"Which format is best for gapless albums?","acceptedAnswer":{"@type":"Answer","text":"FLAC is ideal for lossless archiving and native gapless support; Opus and modern LAME MP3 also support gapless metadata."}}]}</script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-brand" href="/">
+          <img src="/logo-v4.webp" alt="nRnWorld logo" width="32" height="32" />
+          n<span>R</span>nWorld
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="/">Projects</a>
+          <a href="/guides/" aria-current="page">Guides</a>
+          <a href="/SecretPrompts/">SecretPrompts</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-wrap">
+      <p style="font-size: 0.85rem; color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px;">
+        <a href="/guides/" style="text-decoration: none;">Guides</a> · Desktop Audio
+      </p>
+      <h1>How Gapless Audio Playback Works on Windows (and Why Tracks Click)</h1>
+      <p class="lead">Listening to a live concert recording, concept album, or continuous DJ set only to hear a half-second stutter between tracks ruins the flow. Understanding audio frame padding explains why gaps happen and how to eliminate them.</p>
+      <p class="meta-bar">Published by nRnWorld · Updated December 14, 2026 · Related tool: <a href="/p/doggyplayer/">Doggy-Player</a></p>
+
+      <h2>The Problem</h2>
+      <p>Lossy formats like MP3 encode audio in fixed-size frames (typically 1,152 samples). When a song's exact length does not divide evenly into frames, the encoder pads the start and end with silence. Players that ignore encoder-delay metadata play that silence aloud as a noticeable click or pause.</p>
+
+      <h2>Step-by-Step Solution</h2>
+      <ol>
+        <li>Check your source file format: lossless formats such as FLAC and WAV preserve exact sample boundaries natively without encoder-delay padding.</li>
+        <li>If you use MP3, encode with a modern LAME encoder that writes Xing/Info gapless delay and padding headers into the file.</li>
+        <li>Use a Windows desktop player that supports pre-buffering and gapless decoding (such as Doggy-Player) rather than basic browser players that tear down the audio pipeline between tracks.</li>
+        <li>When preparing a single continuous compilation or DJ mix for devices that lack gapless support, join tracks cleanly with NOBreak-Audio-Builder so transitions remain sample-accurate.</li>
+        <li>Avoid enabling aggressive audio normalizers or Bluetooth codec re-initialization between tracks, which can reintroduce brief pauses.</li>
+      </ol>
+
+      <div class="callout">
+        <h3>Related nRnWorld Tool: Doggy-Player</h3>
+        <p>Want to put this workflow into practice? Read the full documentation, features, and limitations on the <a href="/p/doggyplayer/"><strong>Doggy-Player product page →</strong></a>.</p>
+      </div>
+
+      <h2>Limitations &amp; Things to Watch Out For</h2>
+      <ul>
+        <li>Older MP3 files encoded without LAME gapless tags cannot be made perfectly seamless by a player alone without crossfading or re-encoding from a lossless master.</li>
+        <li>Some Bluetooth speakers introduce slight hardware buffer hiccups independently of the desktop audio player.</li>
+      </ul>
+
+      <div class="callout callout--warn">
+        <h3>Privacy &amp; Lawful Use</h3>
+        <p style="margin-bottom: 0;">Local desktop audio players and mixers process files directly on your drive with no cloud upload. Work only with audio files you own or are licensed to mix.</p>
+      </div>
+
+      <h2>Frequently Asked Questions</h2>
+      <details open>
+        <summary>Is crossfading the same as gapless playback?</summary>
+        <p>No. Crossfading fades one track out while fading the next in, altering the original transition. True gapless playback plays the exact end sample of track 1 followed immediately by the first sample of track 2.</p>
+      </details>
+      <details>
+        <summary>Which format is best for gapless albums?</summary>
+        <p>FLAC is ideal for lossless archiving and native gapless support; Opus and modern LAME MP3 also support gapless metadata.</p>
+      </details>
+
+      <p style="margin-top: 2em;"><a class="btn btn--ghost" href="/guides/">← Browse all nRnWorld Guides</a></p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <span>© 2026 nRnWorld</span>
+        <nav class="site-footer__links" aria-label="Footer navigation">
+          <a href="/">Projects</a>
+          <a href="/guides/">Guides</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Contact</a>
+          <a href="/terms/">Terms</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://github.com/nRn-World" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

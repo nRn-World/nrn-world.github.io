@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-25T21:06:22.184Z",
+  "fetchedAt": "2026-12-14T20:15:29.373Z",
   "successCount": 26,
   "totalRepos": 26,
   "repos": {
@@ -9,7 +9,7 @@
       "starsCount": 1,
       "githubPushedAt": "2026-11-23T10:46:58Z",
       "assets": [],
-      "lastFetched": 1795640754165,
+      "lastFetched": 1797279303080,
       "fetchOk": true
     },
     "AnimalPuzzle": {
@@ -18,21 +18,21 @@
       "starsCount": 1,
       "githubPushedAt": "2026-11-23T10:24:30Z",
       "assets": [],
-      "lastFetched": 1795640755076,
+      "lastFetched": 1797279303825,
       "fetchOk": true
     },
     "TeamAi": {
       "repoName": "TeamAi",
       "totalDownloads": 0,
       "starsCount": 2,
-      "githubPushedAt": "2026-11-25T19:59:44Z",
+      "githubPushedAt": "2026-12-09T05:51:07Z",
       "assets": [],
-      "lastFetched": 1795640756029,
+      "lastFetched": 1797279304590,
       "fetchOk": true
     },
     "Doggy-Player": {
       "repoName": "Doggy-Player",
-      "totalDownloads": 1233,
+      "totalDownloads": 1408,
       "starsCount": 8,
       "latestVersion": "v1.1.79",
       "latestReleaseDate": "2026-11-24T00:24:39Z",
@@ -41,67 +41,67 @@
         {
           "name": "Doggy-Player-1.1.79.AppImage",
           "size": 177460673,
-          "download_count": 2,
+          "download_count": 46,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.79/Doggy-Player-1.1.79.AppImage"
         },
         {
           "name": "Doggy-Player-1.1.79.dmg",
           "size": 156395147,
-          "download_count": 2,
+          "download_count": 17,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.79/Doggy-Player-1.1.79.dmg"
         },
         {
           "name": "Doggy-Player-1.1.79.dmg.blockmap",
           "size": 165019,
-          "download_count": 1,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.79/Doggy-Player-1.1.79.dmg.blockmap"
         },
         {
           "name": "Doggy-Player-1.1.79.zip",
           "size": 150317885,
-          "download_count": 3,
+          "download_count": 5,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.79/Doggy-Player-1.1.79.zip"
         },
         {
           "name": "Doggy-Player-1.1.79.zip.blockmap",
           "size": 158508,
-          "download_count": 1,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.79/Doggy-Player-1.1.79.zip.blockmap"
         },
         {
           "name": "Doggy-Player-Setup-1.1.79.exe",
           "size": 137592643,
-          "download_count": 4,
+          "download_count": 15,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.79/Doggy-Player-Setup-1.1.79.exe"
         },
         {
           "name": "Doggy-Player-Setup-1.1.79.exe.blockmap",
           "size": 145537,
-          "download_count": 3,
+          "download_count": 5,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.79/Doggy-Player-Setup-1.1.79.exe.blockmap"
         },
         {
           "name": "Doggy-Player-Setup-1.1.79.zip",
           "size": 187372584,
-          "download_count": 4,
+          "download_count": 5,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.79/Doggy-Player-Setup-1.1.79.zip"
         },
         {
           "name": "latest-linux.yml",
           "size": 379,
-          "download_count": 1,
+          "download_count": 64,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.79/latest-linux.yml"
         },
         {
           "name": "latest-mac.yml",
           "size": 498,
-          "download_count": 1,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.79/latest-mac.yml"
         },
         {
           "name": "latest.yml",
           "size": 356,
-          "download_count": 6,
+          "download_count": 111,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.79/latest.yml"
         },
         {
@@ -191,7 +191,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.77.exe",
           "size": 137592164,
-          "download_count": 1,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.78/Doggy-Player-Setup-1.1.77.exe"
         },
         {
@@ -203,7 +203,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.78.exe",
           "size": 137592586,
-          "download_count": 1,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.78/Doggy-Player-Setup-1.1.78.exe"
         },
         {
@@ -239,7 +239,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.72.exe",
           "size": 137584937,
-          "download_count": 6,
+          "download_count": 7,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.72/Doggy-Player-Setup-1.1.72.exe"
         },
         {
@@ -251,19 +251,19 @@
         {
           "name": "Doggy-Player-Setup-1.1.71.exe",
           "size": 137581323,
-          "download_count": 7,
+          "download_count": 8,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.71/Doggy-Player-Setup-1.1.71.exe"
         },
         {
           "name": "Doggy-Player-Setup-1.1.71.zip",
           "size": 187359781,
-          "download_count": 10,
+          "download_count": 11,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.71/Doggy-Player-Setup-1.1.71.zip"
         },
         {
           "name": "Doggy-Player-Setup-1.1.70.exe",
           "size": 137580510,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.70/Doggy-Player-Setup-1.1.70.exe"
         },
         {
@@ -275,7 +275,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.69.exe",
           "size": 137577626,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.69/Doggy-Player-Setup-1.1.69.exe"
         },
         {
@@ -287,7 +287,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.67.exe",
           "size": 137576132,
-          "download_count": 4,
+          "download_count": 5,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.67/Doggy-Player-Setup-1.1.67.exe"
         },
         {
@@ -299,7 +299,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.66.exe",
           "size": 137576384,
-          "download_count": 4,
+          "download_count": 5,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.66/Doggy-Player-Setup-1.1.66.exe"
         },
         {
@@ -311,7 +311,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.65.exe",
           "size": 137575496,
-          "download_count": 4,
+          "download_count": 5,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.65/Doggy-Player-Setup-1.1.65.exe"
         },
         {
@@ -323,7 +323,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.64.exe",
           "size": 137574831,
-          "download_count": 6,
+          "download_count": 7,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.64/Doggy-Player-Setup-1.1.64.exe"
         },
         {
@@ -335,7 +335,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.63.exe",
           "size": 137573516,
-          "download_count": 8,
+          "download_count": 9,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.63/Doggy-Player-Setup-1.1.63.exe"
         },
         {
@@ -347,7 +347,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.61.exe",
           "size": 147345931,
-          "download_count": 4,
+          "download_count": 5,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.61/Doggy-Player-Setup-1.1.61.exe"
         },
         {
@@ -359,7 +359,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.59.exe",
           "size": 147345563,
-          "download_count": 7,
+          "download_count": 8,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.59/Doggy-Player-Setup-1.1.59.exe"
         },
         {
@@ -371,7 +371,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.58.exe",
           "size": 147345072,
-          "download_count": 7,
+          "download_count": 8,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.58/Doggy-Player-Setup-1.1.58.exe"
         },
         {
@@ -383,7 +383,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.56.exe",
           "size": 147344894,
-          "download_count": 9,
+          "download_count": 10,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.56/Doggy-Player-Setup-1.1.56.exe"
         },
         {
@@ -395,7 +395,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.55.exe",
           "size": 147344869,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.55/Doggy-Player-Setup-1.1.55.exe"
         },
         {
@@ -407,7 +407,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.54.exe",
           "size": 147344818,
-          "download_count": 4,
+          "download_count": 5,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.54/Doggy-Player-Setup-1.1.54.exe"
         },
         {
@@ -419,7 +419,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.53.exe",
           "size": 147344768,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.53/Doggy-Player-Setup-1.1.53.exe"
         },
         {
@@ -431,7 +431,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.51.exe",
           "size": 147344407,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.51/Doggy-Player-Setup-1.1.51.exe"
         },
         {
@@ -443,7 +443,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.48.exe",
           "size": 147344534,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.48/Doggy-Player-Setup-1.1.48.exe"
         },
         {
@@ -455,7 +455,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.47.exe",
           "size": 147344360,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.47/Doggy-Player-Setup-1.1.47.exe"
         },
         {
@@ -467,7 +467,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.46.exe",
           "size": 147343989,
-          "download_count": 5,
+          "download_count": 6,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.46/Doggy-Player-Setup-1.1.46.exe"
         },
         {
@@ -479,7 +479,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.45.exe",
           "size": 147344242,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.45/Doggy-Player-Setup-1.1.45.exe"
         },
         {
@@ -491,7 +491,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.44.exe",
           "size": 147343419,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.44/Doggy-Player-Setup-1.1.44.exe"
         },
         {
@@ -503,7 +503,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.41.exe",
           "size": 147343701,
-          "download_count": 3,
+          "download_count": 4,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.41/Doggy-Player-Setup-1.1.41.exe"
         },
         {
@@ -515,7 +515,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.38.exe",
           "size": 147342713,
-          "download_count": 3,
+          "download_count": 4,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.38/Doggy-Player-Setup-1.1.38.exe"
         },
         {
@@ -527,7 +527,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.37.exe",
           "size": 124735330,
-          "download_count": 6,
+          "download_count": 7,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.37/Doggy-Player-Setup-1.1.37.exe"
         },
         {
@@ -539,7 +539,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.36.exe",
           "size": 124735089,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.36/Doggy-Player-Setup-1.1.36.exe"
         },
         {
@@ -551,7 +551,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.35.exe",
           "size": 124738593,
-          "download_count": 4,
+          "download_count": 5,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.35/Doggy-Player-Setup-1.1.35.exe"
         },
         {
@@ -563,7 +563,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.34.exe",
           "size": 124734425,
-          "download_count": 9,
+          "download_count": 10,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.34/Doggy-Player-Setup-1.1.34.exe"
         },
         {
@@ -575,7 +575,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.33.exe",
           "size": 127363201,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.33/Doggy-Player-Setup-1.1.33.exe"
         },
         {
@@ -587,7 +587,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.32.exe",
           "size": 122891853,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.32/Doggy-Player-Setup-1.1.32.exe"
         },
         {
@@ -599,7 +599,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.31.exe",
           "size": 122889312,
-          "download_count": 5,
+          "download_count": 6,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.31/Doggy-Player-Setup-1.1.31.exe"
         },
         {
@@ -611,7 +611,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.30.exe",
           "size": 122887149,
-          "download_count": 5,
+          "download_count": 6,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.30/Doggy-Player-Setup-1.1.30.exe"
         },
         {
@@ -623,7 +623,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.29.exe",
           "size": 122887030,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.29/Doggy-Player-Setup-1.1.29.exe"
         },
         {
@@ -635,7 +635,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.27.exe",
           "size": 122885037,
-          "download_count": 4,
+          "download_count": 5,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.28/Doggy-Player-Setup-1.1.27.exe"
         },
         {
@@ -647,7 +647,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.28.exe",
           "size": 122887064,
-          "download_count": 5,
+          "download_count": 6,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.28/Doggy-Player-Setup-1.1.28.exe"
         },
         {
@@ -659,7 +659,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.26.exe",
           "size": 122881551,
-          "download_count": 5,
+          "download_count": 6,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.26/Doggy-Player-Setup-1.1.26.exe"
         },
         {
@@ -671,7 +671,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.25.exe",
           "size": 122881552,
-          "download_count": 5,
+          "download_count": 6,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.25/Doggy-Player-Setup-1.1.25.exe"
         },
         {
@@ -683,7 +683,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.24.exe",
           "size": 122881378,
-          "download_count": 3,
+          "download_count": 4,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.24/Doggy-Player-Setup-1.1.24.exe"
         },
         {
@@ -695,7 +695,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.23.exe",
           "size": 122881438,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.23/Doggy-Player-Setup-1.1.23.exe"
         },
         {
@@ -707,7 +707,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.22.exe",
           "size": 122881086,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.22/Doggy-Player-Setup-1.1.22.exe"
         },
         {
@@ -719,7 +719,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.21.exe",
           "size": 122880750,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.21/Doggy-Player-Setup-1.1.21.exe"
         },
         {
@@ -731,7 +731,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.20.exe",
           "size": 122880342,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.20/Doggy-Player-Setup-1.1.20.exe"
         },
         {
@@ -743,7 +743,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.19.exe",
           "size": 122879799,
-          "download_count": 1,
+          "download_count": 2,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.19/Doggy-Player-Setup-1.1.19.exe"
         },
         {
@@ -755,7 +755,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.18.exe",
           "size": 122879178,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.18/Doggy-Player-Setup-1.1.18.exe"
         },
         {
@@ -767,7 +767,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.17.exe",
           "size": 122879285,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.17/Doggy-Player-Setup-1.1.17.exe"
         },
         {
@@ -779,7 +779,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.16.exe",
           "size": 122878067,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.16/Doggy-Player-Setup-1.1.16.exe"
         },
         {
@@ -791,7 +791,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.15.exe",
           "size": 122877811,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.15/Doggy-Player-Setup-1.1.15.exe"
         },
         {
@@ -803,7 +803,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.14.exe",
           "size": 118243109,
-          "download_count": 3,
+          "download_count": 4,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.14/Doggy-Player-Setup-1.1.14.exe"
         },
         {
@@ -815,7 +815,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.13.exe",
           "size": 118242948,
-          "download_count": 3,
+          "download_count": 4,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.13/Doggy-Player-Setup-1.1.13.exe"
         },
         {
@@ -827,7 +827,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.12.exe",
           "size": 118242459,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.12/Doggy-Player-Setup-1.1.12.exe"
         },
         {
@@ -839,7 +839,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.11.exe",
           "size": 118255639,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.11/Doggy-Player-Setup-1.1.11.exe"
         },
         {
@@ -851,7 +851,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.9.exe",
           "size": 117561055,
-          "download_count": 1,
+          "download_count": 2,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.9/Doggy-Player-Setup-1.1.9.exe"
         },
         {
@@ -863,7 +863,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.8.exe",
           "size": 117560985,
-          "download_count": 4,
+          "download_count": 5,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.8/Doggy-Player-Setup-1.1.8.exe"
         },
         {
@@ -875,7 +875,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.7.exe",
           "size": 117559208,
-          "download_count": 1,
+          "download_count": 2,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.7/Doggy-Player-Setup-1.1.7.exe"
         },
         {
@@ -887,7 +887,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.3.exe",
           "size": 117461632,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.3/Doggy-Player-Setup-1.1.3.exe"
         },
         {
@@ -899,7 +899,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.2.exe",
           "size": 117461596,
-          "download_count": 7,
+          "download_count": 8,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.2/Doggy-Player-Setup-1.1.2.exe"
         },
         {
@@ -911,7 +911,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.1.exe",
           "size": 116512013,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.1/Doggy-Player-Setup-1.1.1.exe"
         },
         {
@@ -923,7 +923,7 @@
         {
           "name": "Doggy-Player-Setup-1.0.9.exe",
           "size": 115341417,
-          "download_count": 5,
+          "download_count": 6,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.0/Doggy-Player-Setup-1.0.9.exe"
         },
         {
@@ -935,7 +935,7 @@
         {
           "name": "Doggy-Player-Setup-1.1.0.exe",
           "size": 115341366,
-          "download_count": 5,
+          "download_count": 6,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/v1.1.0/Doggy-Player-Setup-1.1.0.exe"
         },
         {
@@ -947,7 +947,7 @@
         {
           "name": "DoggyStyle-Player-Setup-1.0.9.exe",
           "size": 115341441,
-          "download_count": 5,
+          "download_count": 6,
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/1.0.9/DoggyStyle-Player-Setup-1.0.9.exe"
         },
         {
@@ -957,12 +957,12 @@
           "browser_download_url": "https://github.com/nRn-World/DoggyPlayer/releases/download/1.0.9/DoggyStyle-Player.zip.Setup-1.0.9.zip"
         }
       ],
-      "lastFetched": 1795640758322,
+      "lastFetched": 1797279307146,
       "fetchOk": true
     },
     "WindowsSmartTaskbar": {
       "repoName": "WindowsSmartTaskbar",
-      "totalDownloads": 80,
+      "totalDownloads": 110,
       "starsCount": 5,
       "latestVersion": "v1.5.17",
       "latestReleaseDate": "2026-04-29T20:57:35Z",
@@ -983,7 +983,7 @@
         {
           "name": "releases.win.json",
           "size": 799,
-          "download_count": 90,
+          "download_count": 99,
           "browser_download_url": "https://github.com/nRn-World/WindowsSmartTaskbar/releases/download/v1.5.17/releases.win.json"
         },
         {
@@ -1007,28 +1007,28 @@
         {
           "name": "WindowsSmartTaskbar-win-Portable.zip",
           "size": 71189521,
-          "download_count": 12,
+          "download_count": 19,
           "browser_download_url": "https://github.com/nRn-World/WindowsSmartTaskbar/releases/download/v1.5.17/WindowsSmartTaskbar-win-Portable.zip"
         },
         {
           "name": "WindowsSmartTaskbar-win-Setup.exe",
           "size": 73919503,
-          "download_count": 36,
+          "download_count": 41,
           "browser_download_url": "https://github.com/nRn-World/WindowsSmartTaskbar/releases/download/v1.5.17/WindowsSmartTaskbar-win-Setup.exe"
         },
         {
           "name": "WindowsSmartTaskbar-v1.5.0.zip",
           "size": 65681944,
-          "download_count": 0,
+          "download_count": 1,
           "browser_download_url": "https://github.com/nRn-World/WindowsSmartTaskbar/releases/download/v1.5.0/WindowsSmartTaskbar-v1.5.0.zip"
         }
       ],
-      "lastFetched": 1795640759413,
+      "lastFetched": 1797279308845,
       "fetchOk": true
     },
     "NOBreak-Audio-Builder": {
       "repoName": "NOBreak-Audio-Builder",
-      "totalDownloads": 90,
+      "totalDownloads": 112,
       "starsCount": 5,
       "latestVersion": "v1.0.11",
       "latestReleaseDate": "2026-11-05T21:55:21Z",
@@ -1037,25 +1037,25 @@
         {
           "name": "latest-linux.yml",
           "size": 578,
-          "download_count": 2,
+          "download_count": 4,
           "browser_download_url": "https://github.com/nRn-World/NOBreak-Audio-Builder/releases/download/v1.0.11/latest-linux.yml"
         },
         {
           "name": "latest-mac.yml",
           "size": 537,
-          "download_count": 1,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/NOBreak-Audio-Builder/releases/download/v1.0.11/latest-mac.yml"
         },
         {
           "name": "latest.yml",
           "size": 378,
-          "download_count": 3,
+          "download_count": 7,
           "browser_download_url": "https://github.com/nRn-World/NOBreak-Audio-Builder/releases/download/v1.0.11/latest.yml"
         },
         {
           "name": "NoBreak-Audio-Builder-1.0.11-linux.AppImage",
           "size": 149271575,
-          "download_count": 2,
+          "download_count": 4,
           "browser_download_url": "https://github.com/nRn-World/NOBreak-Audio-Builder/releases/download/v1.0.11/NoBreak-Audio-Builder-1.0.11-linux.AppImage"
         },
         {
@@ -1067,7 +1067,7 @@
         {
           "name": "NoBreak-Audio-Builder-1.0.11-mac.dmg",
           "size": 137077155,
-          "download_count": 1,
+          "download_count": 6,
           "browser_download_url": "https://github.com/nRn-World/NOBreak-Audio-Builder/releases/download/v1.0.11/NoBreak-Audio-Builder-1.0.11-mac.dmg"
         },
         {
@@ -1091,7 +1091,7 @@
         {
           "name": "NoBreak-Audio-Builder-1.0.11-windows.exe",
           "size": 114693423,
-          "download_count": 3,
+          "download_count": 4,
           "browser_download_url": "https://github.com/nRn-World/NOBreak-Audio-Builder/releases/download/v1.0.11/NoBreak-Audio-Builder-1.0.11-windows.exe"
         },
         {
@@ -1145,7 +1145,7 @@
         {
           "name": "NoBreak-Audio-Builder-1.0.7-windows.exe",
           "size": 114476991,
-          "download_count": 4,
+          "download_count": 5,
           "browser_download_url": "https://github.com/nRn-World/NOBreak-Audio-Builder/releases/download/v1.0.7/NoBreak-Audio-Builder-1.0.7-windows.exe"
         },
         {
@@ -1157,7 +1157,7 @@
         {
           "name": "NoBreak-Audio-Builder-1.0.6-windows.exe",
           "size": 114477110,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/NOBreak-Audio-Builder/releases/download/v1.0.6/NoBreak-Audio-Builder-1.0.6-windows.exe"
         },
         {
@@ -1169,7 +1169,7 @@
         {
           "name": "NoBreak-Audio-Builder-1.0.5-windows.exe",
           "size": 114476948,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/NOBreak-Audio-Builder/releases/download/v1.0.5/NoBreak-Audio-Builder-1.0.5-windows.exe"
         },
         {
@@ -1181,7 +1181,7 @@
         {
           "name": "NoBreak-Audio-Builder-1.0.4-windows.exe",
           "size": 114477061,
-          "download_count": 1,
+          "download_count": 2,
           "browser_download_url": "https://github.com/nRn-World/NOBreak-Audio-Builder/releases/download/v1.0.4/NoBreak-Audio-Builder-1.0.4-windows.exe"
         },
         {
@@ -1193,7 +1193,7 @@
         {
           "name": "NoBreak-Audio-Builder-1.0.3-windows.exe",
           "size": 114476944,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/NOBreak-Audio-Builder/releases/download/v1.0.3/NoBreak-Audio-Builder-1.0.3-windows.exe"
         },
         {
@@ -1205,7 +1205,7 @@
         {
           "name": "NoBreak-Audio-Builder-1.0.2-windows.exe",
           "size": 114477131,
-          "download_count": 3,
+          "download_count": 4,
           "browser_download_url": "https://github.com/nRn-World/NOBreak-Audio-Builder/releases/download/v1.0.2/NoBreak-Audio-Builder-1.0.2-windows.exe"
         },
         {
@@ -1217,7 +1217,7 @@
         {
           "name": "NoBreak-Audio-Builder-Setup-1.0.0.exe",
           "size": 114477140,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/NOBreak-Audio-Builder/releases/download/v1.0.0/NoBreak-Audio-Builder-Setup-1.0.0.exe"
         },
         {
@@ -1227,12 +1227,12 @@
           "browser_download_url": "https://github.com/nRn-World/NOBreak-Audio-Builder/releases/download/v1.0.0/NoBreak-Audio-Builder-Setup-1.0.0.zip"
         }
       ],
-      "lastFetched": 1795640760726,
+      "lastFetched": 1797279309979,
       "fetchOk": true
     },
     "OctosArmy": {
       "repoName": "OctosArmy",
-      "totalDownloads": 23,
+      "totalDownloads": 32,
       "starsCount": 8,
       "latestVersion": "v1.1.37",
       "latestReleaseDate": "2026-10-13T15:23:53Z",
@@ -1259,37 +1259,37 @@
         {
           "name": "OctosArmy-Setup-1.1.36.exe",
           "size": 114363587,
-          "download_count": 3,
+          "download_count": 4,
           "browser_download_url": "https://github.com/nRn-World/OctosArmy/releases/download/v1.1.36/OctosArmy-Setup-1.1.36.exe"
         },
         {
           "name": "OctosArmy-Setup-1.1.35.exe",
           "size": 114362849,
-          "download_count": 1,
+          "download_count": 2,
           "browser_download_url": "https://github.com/nRn-World/OctosArmy/releases/download/v1.1.35/OctosArmy-Setup-1.1.35.exe"
         },
         {
           "name": "OctosArmy-Setup-1.1.34.exe",
           "size": 114362590,
-          "download_count": 7,
+          "download_count": 8,
           "browser_download_url": "https://github.com/nRn-World/OctosArmy/releases/download/v1.1.34/OctosArmy-Setup-1.1.34.exe"
         },
         {
           "name": "OctosArmy-Setup-1.1.33.exe",
           "size": 117842302,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/OctosArmy/releases/download/v1.1.33/OctosArmy-Setup-1.1.33.exe"
         },
         {
           "name": "OctosArmy-Setup-1.1.32.exe",
           "size": 112087926,
-          "download_count": 1,
+          "download_count": 2,
           "browser_download_url": "https://github.com/nRn-World/OctosArmy/releases/download/v1.1.32/OctosArmy-Setup-1.1.32.exe"
         },
         {
           "name": "OctosArmy-Setup-1.1.31.exe",
           "size": 114192925,
-          "download_count": 4,
+          "download_count": 5,
           "browser_download_url": "https://github.com/nRn-World/OctosArmy/releases/download/v1.1.31/OctosArmy-Setup-1.1.31.exe"
         },
         {
@@ -1301,23 +1301,23 @@
         {
           "name": "OctosArmy-Setup-1.1.30.exe",
           "size": 114193036,
-          "download_count": 0,
+          "download_count": 1,
           "browser_download_url": "https://github.com/nRn-World/OctosArmy/releases/download/v1.1.30/OctosArmy-Setup-1.1.30.exe"
         },
         {
           "name": "OctosArmy-Setup-1.1.29.exe",
           "size": 114193183,
-          "download_count": 2,
+          "download_count": 3,
           "browser_download_url": "https://github.com/nRn-World/OctosArmy/releases/download/v1.1.29/OctosArmy-Setup-1.1.29.exe"
         },
         {
           "name": "OctosArmy-Setup-1.1.28.exe",
           "size": 114193172,
-          "download_count": 1,
+          "download_count": 2,
           "browser_download_url": "https://github.com/nRn-World/OctosArmy/releases/download/v1.1.28/OctosArmy-Setup-1.1.28.exe"
         }
       ],
-      "lastFetched": 1795640761745,
+      "lastFetched": 1797279311162,
       "fetchOk": true
     },
     "TheSilentRoom1986": {
@@ -1326,16 +1326,16 @@
       "starsCount": 1,
       "githubPushedAt": "2026-10-31T03:45:05Z",
       "assets": [],
-      "lastFetched": 1795640762824,
+      "lastFetched": 1797279312339,
       "fetchOk": true
     },
     "NeonPathPuzzle": {
       "repoName": "NeonPathPuzzle",
       "totalDownloads": 0,
       "starsCount": 2,
-      "githubPushedAt": "2026-11-25T08:00:33Z",
+      "githubPushedAt": "2026-12-03T19:12:35Z",
       "assets": [],
-      "lastFetched": 1795640763694,
+      "lastFetched": 1797279313341,
       "fetchOk": true
     },
     "TimeArchitect": {
@@ -1344,7 +1344,7 @@
       "starsCount": 1,
       "githubPushedAt": "2026-11-06T10:25:47Z",
       "assets": [],
-      "lastFetched": 1795640764687,
+      "lastFetched": 1797279314380,
       "fetchOk": true
     },
     "DreamGarden": {
@@ -1353,7 +1353,7 @@
       "starsCount": 1,
       "githubPushedAt": "2026-11-03T05:44:55Z",
       "assets": [],
-      "lastFetched": 1795640765675,
+      "lastFetched": 1797279315402,
       "fetchOk": true
     },
     "DoneTogether": {
@@ -1362,45 +1362,45 @@
       "starsCount": 1,
       "latestVersion": "v1.2.2",
       "latestReleaseDate": "2026-09-03T20:50:41Z",
-      "githubPushedAt": "2026-11-24T21:13:16Z",
+      "githubPushedAt": "2026-12-07T23:12:09Z",
       "assets": [],
-      "lastFetched": 1795640766621,
+      "lastFetched": 1797279316705,
       "fetchOk": true
     },
     "DualShots": {
       "repoName": "DualShots",
-      "totalDownloads": 13,
+      "totalDownloads": 82,
       "starsCount": 1,
       "latestVersion": "v1.2.8",
       "latestReleaseDate": "2026-11-25T21:04:23Z",
-      "githubPushedAt": "2026-11-25T21:04:22Z",
+      "githubPushedAt": "2026-11-25T22:44:54Z",
       "assets": [
         {
           "name": "DualShots-v1.2.8.apk",
           "size": 12845781,
-          "download_count": 0,
+          "download_count": 52,
           "browser_download_url": "https://github.com/nRn-World/DualShots/releases/download/v1.2.8/DualShots-v1.2.8.apk"
         }
       ],
-      "lastFetched": 1795640767675,
+      "lastFetched": 1797279317795,
       "fetchOk": true
     },
     "NexNote": {
       "repoName": "NexNote",
       "totalDownloads": 0,
       "starsCount": 7,
-      "githubPushedAt": "2026-11-10T22:02:45Z",
+      "githubPushedAt": "2026-12-13T21:37:30Z",
       "assets": [],
-      "lastFetched": 1795640768696,
+      "lastFetched": 1797279318752,
       "fetchOk": true
     },
     "SecretPromts": {
       "repoName": "SecretPromts",
       "totalDownloads": 0,
       "starsCount": 1,
-      "githubPushedAt": "2026-10-22T18:46:00Z",
+      "githubPushedAt": "2026-12-12T23:22:03Z",
       "assets": [],
-      "lastFetched": 1795640770448,
+      "lastFetched": 1797279319859,
       "fetchOk": true
     },
     "SiteScannerPro": {
@@ -1409,7 +1409,7 @@
       "starsCount": 1,
       "githubPushedAt": "2026-11-14T02:12:24Z",
       "assets": [],
-      "lastFetched": 1795640771427,
+      "lastFetched": 1797279320841,
       "fetchOk": true
     },
     "GLOBAL_EMERGENCY": {
@@ -1418,7 +1418,7 @@
       "starsCount": 1,
       "githubPushedAt": "2026-08-23T21:36:28Z",
       "assets": [],
-      "lastFetched": 1795640772530,
+      "lastFetched": 1797279321649,
       "fetchOk": true
     },
     "PrivateLinkSaver": {
@@ -1427,21 +1427,21 @@
       "starsCount": 5,
       "githubPushedAt": "2026-11-23T13:59:13Z",
       "assets": [],
-      "lastFetched": 1795640773589,
+      "lastFetched": 1797279322389,
       "fetchOk": true
     },
     "BUGRAIDER": {
       "repoName": "BUGRAIDER",
       "totalDownloads": 0,
-      "starsCount": 8,
+      "starsCount": 9,
       "githubPushedAt": "2026-10-29T05:45:41Z",
       "assets": [],
-      "lastFetched": 1795640774662,
+      "lastFetched": 1797279323271,
       "fetchOk": true
     },
     "BluetoothSafetyLock": {
       "repoName": "BluetoothSafetyLock",
-      "totalDownloads": 13,
+      "totalDownloads": 14,
       "starsCount": 4,
       "latestVersion": "v1.1.4",
       "latestReleaseDate": "2026-09-23T15:02:54Z",
@@ -1450,20 +1450,20 @@
         {
           "name": "BluetoothSafetyLock-v1.1.4.zip",
           "size": 68613880,
-          "download_count": 4,
+          "download_count": 5,
           "browser_download_url": "https://github.com/nRn-World/BluetoothSafetyLock/releases/download/v1.1.4/BluetoothSafetyLock-v1.1.4.zip"
         }
       ],
-      "lastFetched": 1795640775831,
+      "lastFetched": 1797279324252,
       "fetchOk": true
     },
     "FlashVideoDownloader": {
       "repoName": "FlashVideoDownloader",
       "totalDownloads": 0,
       "starsCount": 1,
-      "githubPushedAt": "2026-10-29T18:53:08Z",
+      "githubPushedAt": "2026-12-10T22:41:24Z",
       "assets": [],
-      "lastFetched": 1795640776814,
+      "lastFetched": 1797279325125,
       "fetchOk": true
     },
     "NotePin": {
@@ -1472,16 +1472,16 @@
       "starsCount": 2,
       "githubPushedAt": "2026-10-22T17:32:00Z",
       "assets": [],
-      "lastFetched": 1795640777742,
+      "lastFetched": 1797279325919,
       "fetchOk": true
     },
     "ParkiSthlm": {
       "repoName": "ParkiSthlm",
       "totalDownloads": 0,
       "starsCount": 2,
-      "githubPushedAt": "2026-11-24T20:49:15Z",
+      "githubPushedAt": "2026-12-09T19:48:10Z",
       "assets": [],
-      "lastFetched": 1795640778689,
+      "lastFetched": 1797279326719,
       "fetchOk": true
     },
     "AutoAccountMaker": {
@@ -1490,7 +1490,7 @@
       "starsCount": 2,
       "githubPushedAt": "2026-10-30T23:45:56Z",
       "assets": [],
-      "lastFetched": 1795640779653,
+      "lastFetched": 1797279327490,
       "fetchOk": true
     },
     "GitHubRepoAnalyzer": {
@@ -1499,16 +1499,16 @@
       "starsCount": 1,
       "githubPushedAt": "2026-10-10T21:01:46Z",
       "assets": [],
-      "lastFetched": 1795640781139,
+      "lastFetched": 1797279328388,
       "fetchOk": true
     },
     "Svalna": {
       "repoName": "Svalna",
       "totalDownloads": 0,
-      "starsCount": 1,
-      "githubPushedAt": "2026-08-23T21:32:55Z",
+      "starsCount": 2,
+      "githubPushedAt": "2026-12-07T09:31:31Z",
       "assets": [],
-      "lastFetched": 1795640782184,
+      "lastFetched": 1797279329373,
       "fetchOk": true
     }
   }

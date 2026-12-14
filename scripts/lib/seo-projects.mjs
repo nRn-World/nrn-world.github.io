@@ -84,7 +84,8 @@ export function parseSeoProjects(projectsSrc, imagesSrc) {
       .slice(0, 6);
 
     const repoName = githubUrl.replace(/\/+$/, '').split('/').pop() ?? id;
-    const slug = repoName.replace(/[-_]/g, '').toLowerCase();
+    const rawSlug = repoName.replace(/[-_]/g, '').toLowerCase();
+    const slug = rawSlug === 'secretpromts' ? 'secretprompts' : rawSlug;
     let coverImage = imgKey ? imgMap[imgKey] : undefined;
     if (coverImage && coverImage.startsWith('/')) {
       coverImage = `https://nrnworld.one${coverImage}`;

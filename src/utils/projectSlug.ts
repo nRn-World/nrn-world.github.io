@@ -7,7 +7,8 @@ export function normalizeProjectSlug(raw: string): string {
 }
 
 export function getProjectSlug(project: Project): string {
-  return normalizeProjectSlug(extractRepoName(project.githubUrl));
+  const raw = normalizeProjectSlug(extractRepoName(project.githubUrl));
+  return raw === 'secretpromts' ? 'secretprompts' : raw;
 }
 
 /** Hub detail pages live under /p/ so root paths stay free for GitHub Pages project sites. */

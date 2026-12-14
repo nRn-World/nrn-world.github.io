@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>How to Auto-Lock a Windows PC Using Bluetooth Proximity | nRnWorld</title>
+    <meta name="description" content="Compare Windows Dynamic Lock with lightweight Bluetooth proximity tray utilities, learn how to calibrate disconnect delays, and understand real-world limits." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="canonical" href="https://nrnworld.one/guides/lock-windows-pc-with-bluetooth/" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico?v=4" />
+    <link rel="stylesheet" href="/site-chrome.css" />
+    <meta name="google-adsense-account" content="ca-pub-2518752253653498" />
+    <script
+      async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2518752253653498"
+      crossorigin="anonymous"
+    ></script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Auto-Lock a Windows PC Using Bluetooth Proximity","description":"Compare Windows Dynamic Lock with lightweight Bluetooth proximity tray utilities, learn how to calibrate disconnect delays, and understand real-world limits.","url":"https://nrnworld.one/guides/lock-windows-pc-with-bluetooth/","datePublished":"2026-12-14","dateModified":"2026-12-14","author":{"@type":"Organization","name":"nRnWorld","url":"https://nrnworld.one/"},"publisher":{"@type":"Organization","name":"nRnWorld","url":"https://nrnworld.one/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Will Bluetooth auto-lock ever lock me out permanently?","acceptedAnswer":{"@type":"Answer"}},{"@type":"Question","name":"Can I use Bluetooth headphones instead of a phone?","acceptedAnswer":{"@type":"Answer","text":"Yes, any paired Bluetooth device that disconnects when you walk away can act as the proximity trigger."}}]}</script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-brand" href="/">
+          <img src="/logo-v4.webp" alt="nRnWorld logo" width="32" height="32" />
+          n<span>R</span>nWorld
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="/">Projects</a>
+          <a href="/guides/" aria-current="page">Guides</a>
+          <a href="/SecretPrompts/">SecretPrompts</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-wrap">
+      <p style="font-size: 0.85rem; color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px;">
+        <a href="/guides/" style="text-decoration: none;">Guides</a> · Windows Security
+      </p>
+      <h1>How to Auto-Lock a Windows PC Using Bluetooth Proximity</h1>
+      <p class="lead">Leaving an unlocked Windows workstation unattended in an office, library, or shared home is one of the easiest ways to expose open sessions. Bluetooth proximity locking adds an automatic safety net when you walk away with your phone.</p>
+      <p class="meta-bar">Published by nRnWorld · Updated December 14, 2026 · Related tool: <a href="/p/bluetoothsafetylock/">BluetoothSafetyLock</a></p>
+
+      <h2>The Problem</h2>
+      <p>Pressing Win+L every time you stand up is a great habit, yet almost everyone forgets during a quick coffee break or phone call. Waiting five or ten minutes for the Windows idle screen timeout leaves mail, password managers, and terminals open far too long.</p>
+
+      <h2>Step-by-Step Solution</h2>
+      <ol>
+        <li>Ensure your Windows 10 or Windows 11 account has a strong PIN or password enabled — proximity locking only works if Windows requires credentials on wake.</li>
+        <li>Pair your smartphone or Bluetooth wearable via Windows Settings → Bluetooth &amp; devices.</li>
+        <li>Decide between built-in Windows Dynamic Lock (Settings → Accounts → Sign-in options → Dynamic lock) or a dedicated tray monitor like BluetoothSafetyLock that lets you choose a specific paired device and see connection status clearly.</li>
+        <li>Test the disconnect range by walking out of the room with your phone and timing how many seconds pass before the Windows lock screen appears.</li>
+        <li>Keep a short standard idle screen lock (for example 2–3 minutes) enabled as a fallback in case you leave your phone on your desk.</li>
+      </ol>
+
+      <div class="callout">
+        <h3>Related nRnWorld Tool: BluetoothSafetyLock</h3>
+        <p>Want to put this workflow into practice? Read the full documentation, features, and limitations on the <a href="/p/bluetoothsafetylock/"><strong>BluetoothSafetyLock product page →</strong></a>.</p>
+      </div>
+
+      <h2>Limitations &amp; Things to Watch Out For</h2>
+      <ul>
+        <li>Bluetooth signal strength fluctuates through drywall, glass, and metal desks, so disconnect distance is approximate (often 5 to 15 meters).</li>
+        <li>Aggressive smartphone battery optimization can pause Bluetooth advertising and trigger an early lock while you are still nearby.</li>
+        <li>If you leave your phone on the desk when walking away, Bluetooth proximity will not lock the PC — manual Win+L remains the gold standard.</li>
+      </ul>
+
+      <div class="callout callout--warn">
+        <h3>Privacy &amp; Lawful Use</h3>
+        <p style="margin-bottom: 0;">Local Bluetooth proximity utilities check paired device status through Windows APIs offline and do not transmit location or device identifiers over the internet.</p>
+      </div>
+
+      <h2>Frequently Asked Questions</h2>
+      <details open>
+        <summary>Will Bluetooth auto-lock ever lock me out permanently?</summary>
+        <p>undefined</p>
+      </details>
+      <details>
+        <summary>Can I use Bluetooth headphones instead of a phone?</summary>
+        <p>Yes, any paired Bluetooth device that disconnects when you walk away can act as the proximity trigger.</p>
+      </details>
+
+      <p style="margin-top: 2em;"><a class="btn btn--ghost" href="/guides/">← Browse all nRnWorld Guides</a></p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <span>© 2026 nRnWorld</span>
+        <nav class="site-footer__links" aria-label="Footer navigation">
+          <a href="/">Projects</a>
+          <a href="/guides/">Guides</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Contact</a>
+          <a href="/terms/">Terms</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://github.com/nRn-World" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

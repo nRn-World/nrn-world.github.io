@@ -151,7 +151,7 @@ function buildStaticMain(project, siblings) {
     body.push(`<h2>${t.more}</h2><ul>${items}</ul>`);
   }
 
-  body.push(`<p><a href="/">nRnWorld – ${t.allProjects}</a></p>`);
+  body.push(`<p><a href="/">nRnWorld – ${t.allProjects}</a> · <a href="/guides/">Guides</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a></p>`);
 
   return (
     '<main style="max-width:56rem;margin:0 auto;padding:28px 18px;font-family:system-ui,-apple-system,\'Segoe UI\',sans-serif;line-height:1.65">' +

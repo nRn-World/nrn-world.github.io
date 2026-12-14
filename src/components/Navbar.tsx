@@ -70,6 +70,12 @@ export const Navbar: React.FC<NavbarProps> = ({
           >
             {t('navbar.allProjects')}
           </button>
+          <a
+            href="/guides/"
+            className="py-1.5 transition-colors hover:text-white"
+          >
+            Guides
+          </a>
         </nav>
 
         {/* Right Actions */}
@@ -79,15 +85,14 @@ export const Navbar: React.FC<NavbarProps> = ({
             <span className="text-blue-400 font-bold mr-1.5">{allProjects.length}</span> {t('navbar.projects')}
           </div>
 
-          {/* About Me */}
-          <button
-            type="button"
-            onClick={onOpenAbout}
+          {/* About Page */}
+          <a
+            href="/about/"
             className="hidden lg:flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-blue-400 border border-white/10 text-xs font-semibold tracking-wide hover:border-blue-500/50 hover:text-blue-300 transition-all cursor-pointer"
           >
             <User className="w-3.5 h-3.5" />
             <span>{t('footer.about')}</span>
-          </button>
+          </a>
 
           {/* GitHub Profile Link */}
           <a
@@ -117,13 +122,13 @@ export const Navbar: React.FC<NavbarProps> = ({
 
           <LanguageSwitcher />
 
-          {/* Connect Button — desktop only; mobile uses hamburger menu */}
-          <button
-            onClick={onOpenConnect}
+          {/* Contact Link — desktop only; mobile uses hamburger menu */}
+          <a
+            href="/contact/"
             className="hidden md:flex p-2 bg-blue-600 hover:bg-blue-500 text-white rounded-lg transition-all text-xs font-bold px-4 items-center gap-2 cursor-pointer shadow-lg shadow-blue-900/20"
           >
             {t('navbar.contact')}
-          </button>
+          </a>
 
           {/* Mobile Menu Toggle */}
           <button
@@ -164,16 +169,19 @@ export const Navbar: React.FC<NavbarProps> = ({
                 </span>
               )}
             </button>
-            <button
-              onClick={() => {
-                onOpenAbout();
-                setMobileMenuOpen(false);
-              }}
+            <a
+              href="/guides/"
+              className="text-left text-white/70 hover:text-white py-1.5 text-sm"
+            >
+              Guides
+            </a>
+            <a
+              href="/about/"
               className="text-left text-blue-400 font-medium py-1.5 text-sm flex items-center gap-2"
             >
               <User className="w-4 h-4" />
               {t('footer.about')}
-            </button>
+            </a>
             <a
               href={GITHUB_PROFILE_URL}
               target="_blank"
@@ -183,15 +191,12 @@ export const Navbar: React.FC<NavbarProps> = ({
               <Github className="w-4 h-4" />
               {t('navbar.mobileGithub')}
             </a>
-            <button
-              onClick={() => {
-                onOpenConnect();
-                setMobileMenuOpen(false);
-              }}
+            <a
+              href="/contact/"
               className="text-left text-white/70 hover:text-white py-1.5 text-sm"
             >
               {t('navbar.contact')}
-            </button>
+            </a>
           </div>
         </div>
       )}

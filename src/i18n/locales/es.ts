@@ -53,7 +53,7 @@ export const esUi = deepMerge(enUi, {
       quote:
         'Si tienes una necesidad propia de la herramienta que has creado, seguro que hay más gente con esa misma necesidad.',
       intro:
-        'Robin Ayzit acaba de recibir sus primeros pagos por algo que creó con IA: una extensión de navegador que descarga vídeos. Le hicimos seis preguntas sobre qué se siente y qué hizo que empezara a dar dinero.',
+        'nRnWorld acaba de recibir sus primeros pagos por un proyecto creado con IA: una extensión de navegador para guardar vídeos abiertos. Seis preguntas sobre la experiencia y lo aprendido.',
       q1: '¿Quién eres y cómo llegaste a crear con IA?',
       a1: 'Un padre a punto de cumplir 40 años con un gran interés por la tecnología, los datos y ahora la IA. Soy positivo y trato de llegar a todo lo que puedo.',
       q2: '¿Qué has creado por lo que la gente paga?',
@@ -72,13 +72,13 @@ export const esUi = deepMerge(enUi, {
     show: 'Vibecodepodden',
     episodeTitle: 'La sensación de ganar dinero con algo que has creado tú mismo',
     description:
-      'Robin Ayzit trabaja como técnico de instalaciones en un centro de datos y pasó de su propia necesidad a una extensión de navegador con más de 600 usuarios en seis meses de vibecoding. Habla de qué funcionó, qué no y qué viene después.',
+      'nRnWorld pasó de resolver una necesidad propia a publicar herramientas abiertas y extensiones de navegador. El episodio repasa qué funcionó, qué no y qué viene después.',
     published: '1 nov 2026',
     length: '37 min',
     playHint: 'Ver el episodio',
-    playLabel: 'Reproducir el episodio de Vibecodepodden con Robin Ayzit',
+    playLabel: 'Reproducir el episodio de Vibecodepodden con nRnWorld',
     topicsTitle: 'En este episodio',
-    topic1: 'Cómo empezó Robin y qué herramientas de IA usa para qué',
+    topic1: 'Cómo empezó nRnWorld y qué herramientas de IA se usan para cada tarea',
     topic2: 'Flash Video Downloader: la idea, el desarrollo y una demo en vivo',
     topic3: 'El primer pago, gratis frente a Pro y compras únicas',
     topic4: 'En qué sigue siendo mala la IA cuando creas algo',

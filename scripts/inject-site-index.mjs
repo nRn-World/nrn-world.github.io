@@ -9,6 +9,7 @@ import { readFileSync, writeFileSync, existsSync } from 'fs';
 import { dirname, join } from 'path';
 import { fileURLToPath } from 'url';
 import { loadSeoProjects, SITE } from './lib/seo-projects.mjs';
+import { NEW_GUIDES } from './lib/new-guides-content.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
@@ -39,13 +40,25 @@ const projectItems = projects
   .map((p) => `<li><a href="/p/${p.slug}/">${esc(p.name)}</a> – ${esc(p.tagline)}</li>`)
   .join('');
 
+const guideLinks = [
+  { url: '/guides/', title: 'All nRnWorld Guides & Tutorials' },
+  { url: '/nodnummer-europa/', title: 'Nödnummer i Europa – 112 och lokala nummer' },
+  { url: '/parkering-stockholm/', title: 'Gatuparkering i Stockholm – Taxa 1 till 5 förklarad' },
+  { url: '/no-download-button/', title: 'How to Save Open Web Videos When There Is No Download Button' },
+  { url: '/sign-up-without-real-email/', title: 'How to Test Signups and Protect Your Primary Inbox Safely' },
+  { url: '/hide-bookmarks-chrome/', title: 'How to Hide and Password-Protect Bookmarks in Chrome' },
+  { url: '/sticky-note-on-a-webpage/', title: 'How to Pin Persistent Sticky Notes to Any Webpage' },
+  ...NEW_GUIDES.map((g) => ({ url: `/${g.slug}/`, title: g.title })),
+];
+
 const block = `
-      <p>${projects.length} open source projects and ${appUrls.length} live web apps, built by nRnWorld. Everything runs in the browser, free of charge.</p>
-      <h2>Live web apps</h2>
-      <ul>${appItems}</ul>
-      <h2>Guides</h2>
-      <ul><li><a href="/parkering-stockholm/">Parkering i Stockholm – taxor och priser</a></li><li><a href="/nodnummer-europa/">Nödnummer i Europa – 112 och lokala nummer</a></li></ul>
-      <h2>All projects</h2>
+      <p>nRnWorld is an independent software hub and technical guide library offering ${projects.length} browser extensions, Windows desktop utilities, web applications, and browser games. Every tool is documented with step-by-step instructions, limitations, privacy notes, and direct links to official GitHub releases or browser web stores.</p>
+      <nav aria-label="Primary links">
+        <a href="/guides/">Guides</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/SecretPrompts/">SecretPrompts</a>
+      </nav>
+      <h2>Original Guides</h2>
+      <ul>${guideLinks.map((g) => `<li><a href="${g.url}">${esc(g.title)}</a></li>`).join('')}</ul>
+      <h2>All Projects</h2>
       <ul>${projectItems}</ul>`;
 
 /**
@@ -60,7 +73,7 @@ const rootRe =
 let changed = 0;
 const unguarded = [];
 
-for (const file of ['index.html', '404.html']) {
+for (const file of ['index.html']) {
   const path = join(dist, file);
   if (!existsSync(path)) continue;
   const html = readFileSync(path, 'utf8');
