@@ -48,18 +48,21 @@ a:hover { color: #93c5fd; }
   color: #fff;
   text-decoration: none;
   font-weight: 900;
-  font-size: 1.1rem;
-  letter-spacing: -0.02em;
+  font-size: 1.35rem;
+  letter-spacing: -0.025em;
+  line-height: 1;
   min-height: 44px;
 }
 .site-brand img {
-  width: 36px;
-  height: 36px;
+  width: 44px;
+  height: 44px;
   margin-right: 10px;
   object-fit: contain;
-  border-radius: 8px;
+  flex-shrink: 0;
 }
-.site-brand span { color: var(--accent-strong); }
+.site-brand__text { color: #fff; }
+.site-brand__r,
+.site-brand > span:not(.site-brand__text) { color: var(--accent-strong); }
 .site-nav {
   display: flex;
   flex-wrap: wrap;

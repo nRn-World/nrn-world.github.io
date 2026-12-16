@@ -18,8 +18,8 @@ function headerHtml(active = 'guides') {
   return `    <header class="site-header">
       <div class="site-header__inner">
         <a class="site-brand" href="/">
-          <img src="/logo-v4.webp" alt="nRnWorld logo" width="32" height="32" />
-          n<span>R</span>nWorld
+          <img src="/logo-v4.webp" alt="nRnWorld logo" width="44" height="44" />
+          <span class="site-brand__text">n<span class="site-brand__r">R</span>nWorld</span>
         </a>
         <nav class="site-nav" aria-label="Main navigation">
           <a href="/"${cur('home')}>Projects</a>
@@ -122,7 +122,7 @@ for (const g of EXISTING_GUIDES) {
   let html = readFileSync(filePath, 'utf8');
 
   if (!html.includes('/site-chrome.css')) {
-    html = html.replace('</head>', `    <link rel="stylesheet" href="/site-chrome.css" />\n  </head>`);
+    html = html.replace('</head>', `    <link rel="stylesheet" href="/site-chrome.css?v=2" />\n  </head>`);
   }
   if (!html.includes('ca-pub-2518752253653498')) {
     html = html.replace('</head>', `${ADSENSE_TAGS}\n  </head>`);
@@ -199,7 +199,7 @@ for (const g of NEW_GUIDES) {
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <link rel="canonical" href="${canonical}" />
     <link rel="icon" type="image/x-icon" href="/favicon.ico?v=4" />
-    <link rel="stylesheet" href="/site-chrome.css" />
+    <link rel="stylesheet" href="/site-chrome.css?v=2" />
 ${ADSENSE_TAGS}
     <script type="application/ld+json">${JSON.stringify(pageSchema)}</script>
     <script type="application/ld+json">${JSON.stringify(faqSchema)}</script>
@@ -295,7 +295,7 @@ const guidesHubHtml = `<!doctype html>
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <link rel="canonical" href="https://nrnworld.one/guides/" />
     <link rel="icon" type="image/x-icon" href="/favicon.ico?v=4" />
-    <link rel="stylesheet" href="/site-chrome.css" />
+    <link rel="stylesheet" href="/site-chrome.css?v=2" />
 ${ADSENSE_TAGS}
   </head>
   <body>
