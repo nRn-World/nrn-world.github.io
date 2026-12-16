@@ -56,6 +56,12 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConnect, onOpenAbout }) =>
 
           <a
             href="/about/"
+            onClick={(e) => {
+              if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0) {
+                e.preventDefault();
+                onOpenAbout();
+              }
+            }}
             className="text-blue-400 hover:text-blue-300 font-semibold transition-colors shrink-0"
           >
             {t('footer.about')}

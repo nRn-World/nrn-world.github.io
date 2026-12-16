@@ -29,6 +29,14 @@ export const Navbar: React.FC<NavbarProps> = ({
   const { t } = useI18n();
   const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
 
+  const handleAboutClick = (e: React.MouseEvent<HTMLAnchorElement>, closeMobile = false) => {
+    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0) {
+      e.preventDefault();
+      onOpenAbout();
+      if (closeMobile) setMobileMenuOpen(false);
+    }
+  };
+
   return (
     <nav
       aria-label="Huvudmeny"
@@ -88,6 +96,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           {/* About Page */}
           <a
             href="/about/"
+            onClick={(e) => handleAboutClick(e)}
             className="hidden lg:flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-blue-400 border border-white/10 text-xs font-semibold tracking-wide hover:border-blue-500/50 hover:text-blue-300 transition-all cursor-pointer"
           >
             <User className="w-3.5 h-3.5" />
@@ -177,6 +186,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             </a>
             <a
               href="/about/"
+              onClick={(e) => handleAboutClick(e, true)}
               className="text-left text-blue-400 font-medium py-1.5 text-sm flex items-center gap-2"
             >
               <User className="w-4 h-4" />
