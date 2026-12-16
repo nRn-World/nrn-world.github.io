@@ -45,15 +45,20 @@ a:hover { color: #93c5fd; }
 .site-brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
   color: #fff;
   text-decoration: none;
-  font-weight: 800;
+  font-weight: 900;
   font-size: 1.1rem;
   letter-spacing: -0.02em;
   min-height: 44px;
 }
-.site-brand img { width: 32px; height: 32px; border-radius: 8px; }
+.site-brand img {
+  width: 36px;
+  height: 36px;
+  margin-right: 10px;
+  object-fit: contain;
+  border-radius: 8px;
+}
 .site-brand span { color: var(--accent-strong); }
 .site-nav {
   display: flex;
